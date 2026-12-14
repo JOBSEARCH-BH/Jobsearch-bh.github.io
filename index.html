@@ -215,6 +215,24 @@ footer b{font:15px var(--serif);color:var(--ink2);font-weight:400}
 .cvmore{display:inline-block;margin-top:8px;background:none;border:0;padding:4px 2px;font:inherit;font-size:13.5px;font-weight:600;color:var(--em);cursor:pointer}
 .cvbar .cvnote{font-size:11.5px;margin-top:6px;text-align:left}
 .kwc{font-size:13px;padding:4px 6px 4px 11px}
+/* CV loaded state */
+.cvloaded{display:block;margin-top:0;background:linear-gradient(180deg,#fff,#f3f6f8);border:1.5px solid rgba(13,122,99,.45);border-radius:16px;padding:14px 16px}
+.cvfile{display:flex;align-items:center;gap:14px;min-width:0}
+.cvok{flex:0 0 46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:24px;font-weight:700;color:#fff;background:linear-gradient(145deg,var(--em2),var(--em));box-shadow:0 6px 14px rgba(13,122,99,.25)}
+.cvok.wait{background:linear-gradient(145deg,var(--navy2),var(--navy));font-size:0}
+.cvok.wait::after{content:"";width:20px;height:20px;border-radius:50%;border:3px solid rgba(255,255,255,.3);border-top-color:#fff;animation:cvspin .8s linear infinite}
+@keyframes cvspin{to{transform:rotate(360deg)}}
+.cvtxt{min-width:0;flex:1}
+.cvcap{display:block;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--em);font-weight:700}
+.cvname{display:block;font-size:16px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.cvlinks{display:flex;gap:18px;justify-content:flex-end;margin-top:8px}
+.cvlinks button{background:none;border:0;padding:4px 0;font:inherit;font-size:13.5px;font-weight:600;color:var(--em);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.cvlinks button.rm{color:var(--mut)}
+.cvlinks button:hover{color:var(--navy)}
+.cvfind{display:block;width:100%;margin-top:12px;background:linear-gradient(145deg,var(--navy2),var(--navy));color:#fff;border:0;border-radius:14px;padding:16px;font-size:16.5px;font-weight:600;letter-spacing:.2px;cursor:pointer;box-shadow:0 8px 20px rgba(20,40,77,.25);transition:transform .15s,box-shadow .2s}
+.cvfind:hover{transform:translateY(-1px);box-shadow:0 12px 26px rgba(20,40,77,.3)}
+.cvfind:disabled{opacity:.7;cursor:progress;transform:none}
+.cvfind .sp{display:inline-block;width:15px;height:15px;margin-right:9px;vertical-align:-2px;border-radius:50%;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;animation:cvspin .8s linear infinite}
 </style></head><body><div class="wrap">
 <header id="home"><div class="logo">B</div><div class="brand"><b>Bahrain Job Finder</b><span>Careers in the Kingdom</span></div><div class="topnav" id="topNav"><button class="tnb" id="tnBack" aria-label="Back to sector" title="Back"><span aria-hidden="true">←</span> Back</button><button class="tnb" id="tnHome" aria-label="Home – start a new search" title="Home"><span aria-hidden="true">⌂</span> Home</button></div></header>
 <div class="progress" id="prog"><div class="st" data-s="1"><span class="dot">1</span>Role</div><span class="bar"></span><div class="st" data-s="2"><span class="dot">2</span>Sector</div><span class="bar"></span><div class="st" data-s="3"><span class="dot">3</span>Results</div></div>
@@ -233,9 +251,13 @@ footer b{font:15px var(--serif);color:var(--ink2);font-weight:400}
  <div class="or">or</div>
  <button type="button" class="cvcard" id="cvPick"><span class="cvic" aria-hidden="true">📄</span><span class="cvtx"><b>Match jobs to my CV</b><small>Upload a PDF or Word file and see the best matches first</small></span><span class="cvgo" aria-hidden="true">›</span></button>
  <input type="file" id="cvFile" class="hidden" accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain">
- <div class="cvnote">🔒 Your CV stays on your device — it is never uploaded.</div>
  <div class="cvstatus hidden" id="cvStatus" role="status" aria-live="polite"></div>
- <div class="cvloaded hidden" id="cvLoaded"><span>✓ Your CV is ready</span><button type="button" id="cvShow">Show matches</button><button type="button" class="rm" id="cvRemove">Remove</button></div>
+ <div class="cvloaded hidden" id="cvLoaded">
+  <div class="cvfile"><span class="cvok" id="cvOk" aria-hidden="true">✓</span><span class="cvtxt"><span class="cvcap" id="cvCap">CV uploaded</span><span class="cvname" id="cvName" title=""></span></span></div>
+  <div class="cvlinks" id="cvLinks"><button type="button" id="cvChange">Change file</button><button type="button" class="rm" id="cvRemove">Remove</button></div>
+ </div>
+ <button type="button" class="cvfind hidden" id="cvShow">Find matching jobs</button>
+ <div class="cvnote">🔒 Your CV stays on your device — it is never uploaded.</div>
 </div></section>
 
 <section id="step2" class="hidden"><div class="panel-card">
@@ -543,7 +565,7 @@ $("shSave").onclick=()=>{if(sheetId)toggleSave(sheetId)};$("shApplied").onclick=
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&sheetId)closeSheet()});
 document.addEventListener("click",e=>{const a=e.target.closest("a.apply");if(!a)return;const label=a.getAttribute("data-job");if(!label)return;if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:label,title:label.slice(5),event:true})});
 // ---------- Match my CV (runs only in this browser: the CV is never uploaded, saved or sent anywhere) ----------
-let cvOpen=false,cvMode=false,CV=null,CVS=null,cvSort="match",matchTok=0,cvBusy=false,cvDirty=false;
+let cvParsing=false,cvFileName="",cvRun=0,cvOpen=false,cvMode=false,CV=null,CVS=null,cvSort="match",matchTok=0,cvBusy=false,cvDirty=false;
 const CDN={
  pdf:[["https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js","sha384-/1qUCSGwTur9vjf/z9lmu/eCUYbpOTgSjmpbMQZ1/CtX2v/WcAIKqRv+U1DUCG6e"],["https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js","sha384-/1qUCSGwTur9vjf/z9lmu/eCUYbpOTgSjmpbMQZ1/CtX2v/WcAIKqRv+U1DUCG6e"]],
  worker:[["https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js","sha384-SnzOobpRMLXZ52iJvZm/C0fYw0OQemTXzTjIsdsfMcrCtCEe9qgzxTd3RSklO5x2"],["https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js","sha384-SnzOobpRMLXZ52iJvZm/C0fYw0OQemTXzTjIsdsfMcrCtCEe9qgzxTd3RSklO5x2"]],
@@ -743,7 +765,13 @@ async function refine(tok){const M=CV.M;
 // ----- screens -----
 function cvStatus(msg,err){const e=$("cvStatus");e.textContent=msg||"";e.className="cvstatus"+(msg?"":" hidden")+(err?" err":"")}
 function cvInfo(msg){const e=$("cvWork");if(e){e.textContent=msg||"";e.classList.toggle("hidden",!msg)}}
-function drawCvLoaded(){const on=!!CV&&!cvMode;$("cvLoaded").classList.toggle("hidden",!on)}
+function drawCvLoaded(){const has=!!CV||cvParsing,show=has&&cur!=="step3";
+ $("cvPick").classList.toggle("hidden",show);$("cvLoaded").classList.toggle("hidden",!show);$("cvShow").classList.toggle("hidden",!show);
+ $("cvLinks").classList.toggle("hidden",cvParsing);
+ $("cvOk").classList.toggle("wait",cvParsing);$("cvOk").textContent=cvParsing?"":"✓";
+ $("cvCap").textContent=cvParsing?"Reading your CV…":"CV uploaded";
+ $("cvName").textContent=cvFileName;$("cvName").title=cvFileName;
+ const b=$("cvShow");b.disabled=cvParsing;b.innerHTML=cvParsing?'<span class="sp" aria-hidden="true"></span>Reading your CV…':"Find matching jobs"}
 function drawCvBar(){const kw=$("cvKw");kw.innerHTML="";
  CV.chips.forEach((c,i)=>{const s=el("span","kwc"+(c.t==="t"?" ttl":""));s.appendChild(document.createTextNode(c.k));const b=el("b",null,"✕");b.setAttribute("role","button");b.tabIndex=0;b.setAttribute("aria-label","Remove "+c.k);
   const rm=()=>{CV.chips.splice(i,1);cvDirty=true;drawCvBar()};b.onclick=rm;b.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();rm()}};s.appendChild(b);kw.appendChild(s)});
@@ -753,7 +781,7 @@ function drawCvBar(){const kw=$("cvKw");kw.innerHTML="";
 function syncCv(){const on=cvMode&&!!CV;$("cvBar").classList.toggle("hidden",!on);
  const o=$("fDate").querySelector('option[value="match"]');if(o){o.hidden=!on;o.disabled=!on}
  if(on)drawCvBar();drawCvLoaded()}
-function cvDrop(){CV=null;CVS=null;cvMode=false;cvDirty=false;matchTok++;cvStatus("");try{syncCv()}catch(_){}}
+function cvDrop(){cvRun++;cvParsing=false;cvFileName="";CV=null;CVS=null;cvMode=false;cvDirty=false;matchTok++;cvStatus("");try{syncCv()}catch(_){}}
 function addKeyword(raw){let added=false;
  String(raw).split(/[,;\n]/).map(s=>s.trim().replace(/\s+/g," ").slice(0,40)).filter(Boolean).slice(0,6).forEach(v=>{const n=nt(v);
   const p=CPT.find(p=>p.k.toLowerCase()===v.toLowerCase())||CPT.find(p=>p.re1.test(n));
@@ -765,36 +793,42 @@ $("cvAddBtn").onclick=()=>{if(addKeyword($("cvAdd").value))$("cvAdd").value="";$
 $("cvAdd").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();$("cvAddBtn").click()}};
 $("cvRe").onclick=()=>{cvDirty=false;const tok=++matchTok;computeMatch();syncCv();render(true);refine(tok)};
 $("cvClear").onclick=()=>{cvDrop();if(ready())showResults();else go("step1")};
-$("cvShow").onclick=async()=>{if(!CV||cvBusy)return;try{await load()}catch(e){cvStatus("Couldn't load jobs. Please check your connection and try again.",true);return}
- const tok=++matchTok;computeMatch();cvMode=true;cvSort="match";go("step3");refine(tok)};
+$("cvShow").onclick=async()=>{if(!CV||cvParsing)return;const b=$("cvShow"),run=cvRun;b.disabled=true;b.innerHTML='<span class="sp" aria-hidden="true"></span>Finding matching jobs…';
+ try{await load()}catch(e){if(cur==="step3"){$("count").textContent="Couldn't load jobs. Please refresh."}else cvStatus("Couldn't load jobs. Please check your connection and try again.",true);drawCvLoaded();return}
+ if(run!==cvRun||!CV)return;
+ const tok=++matchTok;computeMatch();cvMode=true;cvSort="match";cvStatus("");
+ if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:"cv-match",title:"CV match",event:true});
+ if(cur==="step3")showResults();else go("step3");refine(tok)};
+$("cvChange").onclick=()=>{if(!cvBusy)$("cvFile").click()};
 $("cvRemove").onclick=()=>{cvDrop()};
 $("cvPick").onclick=()=>{if(!cvBusy)$("cvFile").click()};
 $("cvFile").onchange=()=>{const f=$("cvFile").files[0];$("cvFile").value="";if(f)handleCvFile(f)};
 const cvCard=$("cvPick");["dragenter","dragover"].forEach(ev=>cvCard.addEventListener(ev,e=>{e.preventDefault();cvCard.classList.add("drag")}));
 ["dragleave","drop"].forEach(ev=>cvCard.addEventListener(ev,e=>{e.preventDefault();cvCard.classList.remove("drag")}));
 cvCard.addEventListener("drop",e=>{const f=e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files[0];if(f&&!cvBusy)handleCvFile(f)});
-async function handleCvFile(f){if(cvBusy)return;cvBusy=true;$("cvPick").disabled=true;const name=f.name||"",type=f.type||"";
+async function handleCvFile(f){if(cvBusy)return;cvBusy=true;const name=f.name||"",type=f.type||"",run=++cvRun;
+ const fail=(msg,err)=>{if(run!==cvRun)return;cvParsing=false;cvFileName=CV?CV.name:"";drawCvLoaded();cvStatus(msg,err)};
  try{
   const isPdf=/\.pdf$/i.test(name)||type==="application/pdf",isDocx=/\.docx$/i.test(name)||/officedocument\.wordprocessingml/.test(type),isTxt=/\.txt$/i.test(name)||type==="text/plain";
-  if(/\.doc$/i.test(name)||type==="application/msword"){cvStatus("Older .doc files can't be read here. Please save your CV as a PDF or .docx file and try again.",true);return}
-  if(!isPdf&&!isDocx&&!isTxt){cvStatus("Please choose a PDF, Word (.docx) or text file.",true);return}
-  if(f.size>10*1024*1024){cvStatus("That file is too large. Please choose a CV under 10 MB.",true);return}
-  cvStatus("Reading your CV on this device…");
+  if(/\.doc$/i.test(name)||type==="application/msword"){fail("Older .doc files can't be read here. Please save your CV as a PDF or .docx file and try again.",true);return}
+  if(!isPdf&&!isDocx&&!isTxt){fail("Please choose a PDF, Word (.docx) or text file.",true);return}
+  if(f.size>10*1024*1024){fail("That file is too large. Please choose a CV under 10 MB.",true);return}
+  // read and parse in the background; stay on this page until the visitor presses "Find matching jobs"
+  cvParsing=true;cvFileName=name||"Your CV";cvStatus("");drawCvLoaded();
   let text="";
   try{const buf=await f.arrayBuffer();text=isPdf?await pdfText(buf):isDocx?await docxText(buf):new TextDecoder("utf-8").decode(new Uint8Array(buf))}
   catch(e){const m=String(e&&e.name||"")+" "+String(e&&e.message||"");
-   if(/Password/i.test(m)){cvStatus("This PDF is password-protected. Please remove the password or upload another copy.",true);return}
-   if(/script/i.test(m)||/Failed to fetch|NetworkError|load/i.test(m)){cvStatus("Couldn't load the CV reader. Please check your internet connection and try again.",true);return}
-   cvStatus("Sorry, we couldn't read that file. Please try another copy of your CV (PDF or Word).",true);return}
-  if(text.replace(/\s+/g,"").length<60){cvStatus(isPdf?"This PDF looks like a scan or an image, so there is no text to read. Please upload a text-based PDF or a Word (.docx) file instead.":"We couldn't find readable text in this file. Please try another copy of your CV.",true);return}
+   if(/Password/i.test(m)){fail("This PDF is password-protected. Please remove the password or upload another copy.",true);return}
+   if(/script/i.test(m)||/Failed to fetch|NetworkError|load/i.test(m)){fail("Couldn't load the CV reader. Please check your internet connection and try again.",true);return}
+   fail("Sorry, we couldn't read that file. Please try another copy of your CV (PDF or Word).",true);return}
+  if(run!==cvRun)return;
+  if(text.replace(/\s+/g,"").length<60){fail(isPdf?"This PDF looks like a scan or an image, so there is no text to read. Please upload a text-based PDF or a Word (.docx) file instead.":"We couldn't find readable text in this file. Please try another copy of your CV.",true);return}
   const a=analyzeCV(text);text="";
-  if(!a.chips.length){cvStatus("We couldn't spot job titles or skills in this CV. Please check it is a text-based CV, or try another copy.",true);return}
-  cvStatus("Finding your best matches…");
-  try{await load()}catch(e){cvStatus("Couldn't load jobs. Please check your connection and try again.",true);return}
-  CV=a;cvDirty=false;cvOpen=false;const tok=++matchTok;computeMatch();cvMode=true;cvSort="match";cvStatus("");
-  if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:"cv-match",title:"CV match",event:true});
-  if(cur==="step3")showResults();else go("step3");refine(tok)
- }finally{cvBusy=false;$("cvPick").disabled=false}}
+  if(run!==cvRun)return;
+  if(!a.chips.length){fail("We couldn't spot job titles or skills in this CV. Please check it is a text-based CV, or try another copy.",true);return}
+  a.name=cvFileName;CV=a;CVS=null;cvMode=false;cvDirty=false;cvOpen=false;matchTok++;cvParsing=false;
+  drawCvLoaded()
+ }finally{cvBusy=false;cvParsing=false;drawCvLoaded()}}
 go(fromHash(),true);
 load().catch(()=>{});
 </script><script data-goatcounter="https://jobsearch-bh.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
