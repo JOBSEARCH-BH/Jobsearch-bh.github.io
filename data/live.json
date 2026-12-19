@@ -1,5 +1,5 @@
 {
-"fetched_at": "2026-12-19T01:43:37+00:00",
+"fetched_at": "2026-12-19T06:36:25+00:00",
 "roles": [
 "banking operations",
 "operations officer",
@@ -100,22 +100,22 @@
 ],
 "countries": {
 "Bahrain": 482,
-"Saudi Arabia": 468,
+"Saudi Arabia": 452,
 "United Arab Emirates": 573,
-"Qatar": 358,
-"Kuwait": 305,
-"Oman": 279,
-"Remote": 22
+"Qatar": 357,
+"Kuwait": 306,
+"Oman": 285,
+"Remote": 19
 },
 "linkedin_check": {
-"checked": 475,
+"checked": 219,
 "closed_new": 0,
-"failed": 1,
+"failed": 0,
 "pending": 0,
 "stopped": "",
-"desc_checks": 29,
+"desc_checks": 35,
 "removed": 2,
-"cache": 10608
+"cache": 10587
 },
 "employer_boards": [
 {
@@ -124,7 +124,7 @@
 "count": 0,
 "fetched": 0,
 "error": "",
-"secs": 0.1
+"secs": 0.5
 },
 {
 "board": "ila Bank (JazzHR)",
@@ -132,7 +132,7 @@
 "count": 2,
 "fetched": 3,
 "error": "",
-"secs": 0.1
+"secs": 0.6
 },
 {
 "board": "KFH Bahrain / Ahli United (SuccessFactors)",
@@ -140,7 +140,7 @@
 "count": 0,
 "fetched": 0,
 "error": "",
-"secs": 1.0
+"secs": 0.9
 },
 {
 "board": "Standard Chartered (SuccessFactors)",
@@ -148,7 +148,7 @@
 "count": 21,
 "fetched": 25,
 "error": "",
-"secs": 3.5
+"secs": 5.3
 },
 {
 "board": "HSBC (Eightfold)",
@@ -156,7 +156,7 @@
 "count": 17,
 "fetched": 17,
 "error": "",
-"secs": 2.2
+"secs": 2.7
 },
 {
 "board": "Citi (Workday)",
@@ -172,7 +172,7 @@
 "count": 0,
 "fetched": 0,
 "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs",
-"secs": 0.0
+"secs": 0.1
 },
 {
 "board": "Bapco Energies (Oracle HCM)",
@@ -180,7 +180,7 @@
 "count": 3,
 "fetched": 3,
 "error": "",
-"secs": 3.9
+"secs": 0.7
 },
 {
 "board": "Gulf Air (careers portal)",
@@ -188,7 +188,7 @@
 "count": 5,
 "fetched": 5,
 "error": "",
-"secs": 0.3
+"secs": 0.7
 },
 {
 "board": "stc Bahrain + stc pay (careers portal)",
@@ -196,15 +196,15 @@
 "count": 1,
 "fetched": 1,
 "error": "",
-"secs": 0.8
+"secs": 1.4
 },
 {
 "board": "Tamkeen (careers page)",
-"ok": true,
+"ok": false,
 "count": 0,
-"fetched": 1,
-"error": "",
-"secs": 1.9
+"fetched": 0,
+"error": "HTTPError: 403 Client Error: Forbidden for url: https://tamkeen.bh/en/job-openings/",
+"secs": 0.2
 },
 {
 "board": "GPIC (SuccessFactors)",
@@ -212,7 +212,7 @@
 "count": 0,
 "fetched": 0,
 "error": "",
-"secs": 0.8
+"secs": 0.9
 },
 {
 "board": "APM Terminals / Maersk (Workday)",
@@ -220,7 +220,7 @@
 "count": 0,
 "fetched": 0,
 "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs",
-"secs": 0.4
+"secs": 0.5
 },
 {
 "board": "GE Vernova (Workday)",
@@ -228,7 +228,7 @@
 "count": 0,
 "fetched": 0,
 "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs",
-"secs": 0.0
+"secs": 0.1
 },
 {
 "board": "Hitachi (Workday)",
@@ -236,7 +236,7 @@
 "count": 0,
 "fetched": 0,
 "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs",
-"secs": 0.1
+"secs": 0.0
 },
 {
 "board": "Calo (Teamtailor)",
@@ -244,7 +244,7 @@
 "count": 27,
 "fetched": 31,
 "error": "",
-"secs": 0.3
+"secs": 0.2
 },
 {
 "board": "Tarabut (Workable)",
@@ -260,7 +260,7 @@
 "count": 0,
 "fetched": 1,
 "error": "",
-"secs": 0.6
+"secs": 0.9
 },
 {
 "board": "talabat / Delivery Hero (SmartRecruiters)",
@@ -268,7 +268,7 @@
 "count": 73,
 "fetched": 95,
 "error": "",
-"secs": 1.3
+"secs": 1.6
 },
 {
 "board": "Careem (Greenhouse)",
@@ -316,7 +316,7 @@
 "count": 21,
 "fetched": 31,
 "error": "",
-"secs": 0.1
+"secs": 0.2
 },
 {
 "board": "Salla (Workable)",
@@ -324,7 +324,7 @@
 "count": 21,
 "fetched": 28,
 "error": "",
-"secs": 0.1
+"secs": 0.3
 },
 {
 "board": "Lucidya (Workable)",
@@ -332,7 +332,7 @@
 "count": 19,
 "fetched": 53,
 "error": "",
-"secs": 0.1
+"secs": 0.2
 },
 {
 "board": "Unifonic (Recruitee)",
@@ -340,28 +340,28 @@
 "count": 4,
 "fetched": 9,
 "error": "",
-"secs": 0.2
+"secs": 0.3
 }
 ],
 "descriptions": {
-"live": 2465,
-"with_desc": 2435,
+"live": 2455,
+"with_desc": 2420,
 "by_source": {
-"LinkedIn": "2136/2166",
-"Employer careers (ATS)": "328/328",
+"LinkedIn": "2125/2160",
+"Employer careers (ATS)": "329/329",
 "Workable": "9/9"
 },
 "fetched": 0,
 "failed": 0,
 "skipped": 0,
-"secs": 0.3
+"secs": 0.2
 },
 "status": [
 {
 "source": "LinkedIn",
 "ok": true,
-"count": 2166,
-"note": "2 of 173 searches failed: trade finance (Bahrain): rate limited (429); engineer (Oman): rate limited (429)"
+"count": 2160,
+"note": "4 of 173 searches failed: settlement (Bahrain): rate limited (429); marketing (Bahrain): rate limited (429)"
 },
 {
 "source": "Workable",
@@ -372,11 +372,60 @@
 {
 "source": "Employer careers (ATS)",
 "ok": true,
-"count": 328,
+"count": 329,
 "note": ""
 }
 ],
 "jobs": [
+{
+"title": "Director HR – Bahrain",
+"company": "DHL Express",
+"location": "Muharraq, Muharraq Governorate, Bahrain",
+"posted": "2026-12-19",
+"url": "https://bh.linkedin.com/jobs/view/director-hr-%E2%80%93-bahrain-at-dhl-express-4501969510",
+"id": "director hr bahrain|dhl express",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"payroll",
+"HR operations",
+"HR officer",
+"recruiter",
+"supply chain"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/director-hr-%E2%80%93-bahrain-at-dhl-express-4501969510"
+},
+"families": [
+"HR & admin",
+"Logistics & supply chain"
+]
+},
+{
+"title": "Electrical and Mechanical engineer",
+"company": "Aersense",
+"location": "Manama, Capital Governorate, Bahrain",
+"posted": "2026-12-19",
+"url": "https://bh.linkedin.com/jobs/view/electrical-and-mechanical-engineer-at-aersense-4503349110",
+"id": "electrical and mechanical engineer|aersense",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"mechanical engineer",
+"electrical engineer",
+"project engineer"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/electrical-and-mechanical-engineer-at-aersense-4503349110"
+},
+"families": [
+"Engineering & technical"
+]
+},
 {
 "title": "Senior Enterprise Account Manager, Qatar",
 "company": "Nutanix",
@@ -398,6 +447,134 @@
 "families": [
 "Relationship & client mgmt",
 "Other"
+]
+},
+{
+"title": "Heart of House Specialist (Cafe 999)",
+"company": "W Hotels",
+"location": "Doha, Qatar",
+"posted": "2026-12-19",
+"url": "https://qa.linkedin.com/jobs/view/heart-of-house-specialist-cafe-999-at-w-hotels-4503340454",
+"id": "heart of house specialist cafe 999|w hotels|qatar",
+"country": "Qatar",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"hotel"
+],
+"links": {
+"LinkedIn": "https://qa.linkedin.com/jobs/view/heart-of-house-specialist-cafe-999-at-w-hotels-4503340454"
+},
+"families": [
+"Hospitality & F&B"
+]
+},
+{
+"title": "Chief Talent Officer",
+"company": "HRM Counsel",
+"location": "Kuwait",
+"posted": "2026-12-19",
+"url": "https://kw.linkedin.com/jobs/view/chief-talent-officer-at-hrm-counsel-4504112549",
+"id": "chief talent officer|hrm counsel|kuwait",
+"country": "Kuwait",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"Any job",
+"HR"
+],
+"links": {
+"LinkedIn": "https://kw.linkedin.com/jobs/view/chief-talent-officer-at-hrm-counsel-4504112549"
+},
+"families": [
+"Other",
+"HR & admin"
+]
+},
+{
+"title": "Account Manager",
+"company": "International Information Technology Co LLC",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-19",
+"url": "https://om.linkedin.com/jobs/view/account-manager-at-international-information-technology-co-llc-4504310990",
+"id": "account manager|international information technology co llc|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"relationship manager"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/account-manager-at-international-information-technology-co-llc-4504310990"
+},
+"families": [
+"Relationship & client mgmt"
+]
+},
+{
+"title": "Junior Accountant",
+"company": "BlueZone Auto Center - النطاق الأزرق للعناية بالسيارات",
+"location": "Masqaţ, Oman",
+"posted": "2026-12-19",
+"url": "https://om.linkedin.com/jobs/view/junior-accountant-at-bluezone-auto-center-%D8%A7%D9%84%D9%86%D8%B7%D8%A7%D9%82-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82-%D9%84%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-4504330353",
+"id": "junior accountant|bluezone auto center|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"accountant"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/junior-accountant-at-bluezone-auto-center-%D8%A7%D9%84%D9%86%D8%B7%D8%A7%D9%82-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82-%D9%84%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-4504330353"
+},
+"families": [
+"Accounting & finance"
+]
+},
+{
+"title": "Instructor-Fitness",
+"company": "Courtyard by Marriott",
+"location": "Nizwa, Oman",
+"posted": "2026-12-19",
+"url": "https://om.linkedin.com/jobs/view/instructor-fitness-at-courtyard-by-marriott-4503328890",
+"id": "instructor fitness|courtyard by marriott|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"teacher"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/instructor-fitness-at-courtyard-by-marriott-4503328890"
+},
+"families": [
+"Education"
+]
+},
+{
+"title": "Fitness Instructor",
+"company": "Courtyard by Marriott",
+"location": "Nizwa, Oman",
+"posted": "2026-12-19",
+"url": "https://om.linkedin.com/jobs/view/fitness-instructor-at-courtyard-by-marriott-4503345244",
+"id": "fitness instructor|courtyard by marriott|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"teacher"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/fitness-instructor-at-courtyard-by-marriott-4503345244"
+},
+"families": [
+"Education"
 ]
 },
 {
@@ -584,7 +761,6 @@
 "LinkedIn"
 ],
 "roles": [
-"marketing",
 "digital marketing",
 "remote"
 ],
@@ -787,6 +963,27 @@
 ]
 },
 {
+"title": "Dynamic Yard Planner",
+"company": "DP World",
+"location": "Jeddah, Makkah, Saudi Arabia",
+"posted": "2026-12-18",
+"url": "https://sa.linkedin.com/jobs/view/dynamic-yard-planner-at-dp-world-4502072937",
+"id": "dynamic yard planner|dp world|saudi arabia",
+"country": "Saudi Arabia",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"logistics"
+],
+"links": {
+"LinkedIn": "https://sa.linkedin.com/jobs/view/dynamic-yard-planner-at-dp-world-4502072937"
+},
+"families": [
+"Logistics & supply chain"
+]
+},
+{
 "title": "Sr. Principal Legal Counsel, GCC (excl. UAE)",
 "company": "Medtronic",
 "location": "Riyadh, Riyadh, Saudi Arabia",
@@ -935,27 +1132,6 @@
 },
 "families": [
 "Compliance, risk & audit"
-]
-},
-{
-"title": "Senior Accountant",
-"company": "The Luxe Developers",
-"location": "Dubai, United Arab Emirates",
-"posted": "2026-12-18",
-"url": "https://ae.linkedin.com/jobs/view/senior-accountant-at-the-luxe-developers-4502503992",
-"id": "senior accountant|the luxe developers|united arab emirates",
-"country": "United Arab Emirates",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"accountant"
-],
-"links": {
-"LinkedIn": "https://ae.linkedin.com/jobs/view/senior-accountant-at-the-luxe-developers-4502503992"
-},
-"families": [
-"Accounting & finance"
 ]
 },
 {
@@ -1697,29 +1873,6 @@
 ]
 },
 {
-"title": "Chief Talent Officer",
-"company": "HRM Counsel",
-"location": "Kuwait",
-"posted": "2026-12-18",
-"url": "https://kw.linkedin.com/jobs/view/chief-talent-officer-at-hrm-counsel-4504112549",
-"id": "chief talent officer|hrm counsel|kuwait",
-"country": "Kuwait",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"Any job",
-"HR"
-],
-"links": {
-"LinkedIn": "https://kw.linkedin.com/jobs/view/chief-talent-officer-at-hrm-counsel-4504112549"
-},
-"families": [
-"Other",
-"HR & admin"
-]
-},
-{
 "title": "Data & Integration Engineer",
 "company": "Menzies Aviation",
 "location": "Kuwait City Metropolitan Area",
@@ -1955,27 +2108,6 @@
 ]
 },
 {
-"title": "Site EHS Officer (Omani National) @Siemens Mobility Oman",
-"company": "Siemens",
-"location": "Sohar, Al Batinah North Governorate, Oman",
-"posted": "2026-12-18",
-"url": "https://om.linkedin.com/jobs/view/site-ehs-officer-omani-national-%40siemens-mobility-oman-at-siemens-4469477373",
-"id": "site ehs officer omani national siemens mobility oman|siemens|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"compliance"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/site-ehs-officer-omani-national-%40siemens-mobility-oman-at-siemens-4469477373"
-},
-"families": [
-"Compliance, risk & audit"
-]
-},
-{
 "title": "Account Manager - Food",
 "company": "Snoonu",
 "location": "Ghala Industrial, Masqaţ, Oman",
@@ -2039,6 +2171,50 @@
 ]
 },
 {
+"title": "Senior Data Loss Prevention Engineer",
+"company": "Goodman Masson Oman",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-18",
+"url": "https://om.linkedin.com/jobs/view/senior-data-loss-prevention-engineer-at-goodman-masson-oman-4502941453",
+"id": "senior data loss prevention engineer|goodman masson oman|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/senior-data-loss-prevention-engineer-at-goodman-masson-oman-4502941453"
+},
+"families": [
+"Engineering & technical"
+]
+},
+{
+"title": "Senior Privileged Access Management (PAM) Engineer",
+"company": "Goodman Masson Oman",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-18",
+"url": "https://om.linkedin.com/jobs/view/senior-privileged-access-management-pam-engineer-at-goodman-masson-oman-4502951006",
+"id": "senior privileged access management pam engineer|goodman masson oman|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer",
+"remote"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/senior-privileged-access-management-pam-engineer-at-goodman-masson-oman-4502951006"
+},
+"families": [
+"Engineering & technical",
+"Other"
+]
+},
+{
 "title": "Senior Growth & Marketing Manager – GCC",
 "company": "Confidential",
 "location": "Masqaţ, Oman",
@@ -2054,6 +2230,27 @@
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/senior-growth-marketing-manager-%E2%80%93-gcc-at-confidential-4502517005"
+},
+"families": [
+"Marketing & media"
+]
+},
+{
+"title": "Category Manager",
+"company": "IFFCO Group",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-18",
+"url": "https://om.linkedin.com/jobs/view/category-manager-at-iffco-group-4502509874",
+"id": "category manager|iffco group|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"marketing"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/category-manager-at-iffco-group-4502509874"
 },
 "families": [
 "Marketing & media"
@@ -2209,92 +2406,6 @@
 ]
 },
 {
-"title": "Performance Analyst",
-"company": "Namaa Partners",
-"location": "Riyadh, Riyadh, Saudi Arabia",
-"posted": "2026-12-18",
-"url": "https://sa.linkedin.com/jobs/view/performance-analyst-at-namaa-partners-4502919581",
-"id": "performance analyst|namaa partners|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/performance-analyst-at-namaa-partners-4502919581"
-},
-"families": [
-"Other"
-]
-},
-{
-"title": "Cyber Security Engineer",
-"company": "Vrinda Global",
-"location": "Riyadh, Saudi Arabia",
-"posted": "2026-12-18",
-"url": "https://sa.linkedin.com/jobs/view/cyber-security-engineer-at-vrinda-global-4503960823",
-"id": "cyber security engineer|vrinda global|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/cyber-security-engineer-at-vrinda-global-4503960823"
-},
-"families": [
-"Other"
-]
-},
-{
-"title": "Remote Customer Service Representative",
-"company": "PULSE",
-"location": "Riyadh, Riyadh, Saudi Arabia",
-"posted": "2026-12-18",
-"url": "https://sa.linkedin.com/jobs/view/remote-customer-service-representative-at-pulse-4504122262",
-"id": "remote customer service representative|pulse|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/remote-customer-service-representative-at-pulse-4504122262"
-},
-"remote": true,
-"families": [
-"Other"
-]
-},
-{
-"title": "Customer Service Representative - Remote",
-"company": "PULSE",
-"location": "Riyadh, Riyadh, Saudi Arabia",
-"posted": "2026-12-18",
-"url": "https://sa.linkedin.com/jobs/view/customer-service-representative-remote-at-pulse-4504113768",
-"id": "customer service representative remote|pulse|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/customer-service-representative-remote-at-pulse-4504113768"
-},
-"remote": true,
-"families": [
-"Other"
-]
-},
-{
 "title": "Remote Customer Care Associate",
 "company": "Roseland Resources",
 "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
@@ -2332,27 +2443,6 @@
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/%D9%85%D8%B7%D9%88%D8%B1-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%E2%80%93-%D8%B9%D9%85%D8%A7%D9%86-business-development-commission-based-at-ensdim-4496312824"
-},
-"families": [
-"Other"
-]
-},
-{
-"title": "Senior Privileged Access Management (PAM) Engineer",
-"company": "Goodman Masson Oman",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-18",
-"url": "https://om.linkedin.com/jobs/view/senior-privileged-access-management-pam-engineer-at-goodman-masson-oman-4502951006",
-"id": "senior privileged access management pam engineer|goodman masson oman|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/senior-privileged-access-management-pam-engineer-at-goodman-masson-oman-4502951006"
 },
 "families": [
 "Other"
@@ -2479,6 +2569,7 @@
 "operations analyst",
 "credit administration",
 "credit operations",
+"trade finance",
 "treasury operations",
 "bank",
 "KYC",
@@ -2518,7 +2609,6 @@
 "banking operations",
 "back office",
 "payments operations",
-"settlement",
 "reconciliation",
 "credit administration",
 "credit operations",
@@ -2560,7 +2650,6 @@
 "operations officer",
 "operations analyst",
 "back office",
-"settlement",
 "reconciliation",
 "credit administration",
 "credit operations",
@@ -3252,9 +3341,9 @@
 {
 "title": "Principal Backend Development Engineer",
 "company": "Bybit",
-"location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
+"location": "Abu Dhabi, UAE",
 "posted": "2026-12-17",
-"url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5015081101",
+"url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5034314101",
 "id": "principal backend development engineer|bybit|united arab emirates",
 "country": "United Arab Emirates",
 "sources": [
@@ -3271,7 +3360,7 @@
 "business development"
 ],
 "links": {
-"Employer careers (ATS)": "https://job-boards.eu.greenhouse.io/bybit/jobs/5015081101"
+"Employer careers (ATS)": "https://job-boards.eu.greenhouse.io/bybit/jobs/5034314101"
 },
 "families": [
 "Banking & finance ops",
@@ -3330,39 +3419,6 @@
 },
 "families": [
 "Banking & finance ops"
-]
-},
-{
-"title": "Assistant Group Legal Affairs Manager",
-"company": "Alzayani Investments",
-"location": "Manama, Capital Governorate, Bahrain",
-"posted": "2026-12-17",
-"url": "https://bh.linkedin.com/jobs/view/assistant-group-legal-affairs-manager-at-alzayani-investments-4502351957",
-"id": "assistant group legal affairs manager|alzayani investments",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"settlement",
-"KYC",
-"AML",
-"compliance",
-"financial crime",
-"internal control",
-"risk",
-"government relations",
-"legal",
-"lawyer"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/assistant-group-legal-affairs-manager-at-alzayani-investments-4502351957"
-},
-"families": [
-"Banking & finance ops",
-"Compliance, risk & audit",
-"HR & admin",
-"Legal"
 ]
 },
 {
@@ -3452,7 +3508,6 @@
 "relationship manager",
 "account manager",
 "secretary",
-"marketing",
 "customer service",
 "call centre"
 ],
@@ -3464,8 +3519,38 @@
 "Compliance, risk & audit",
 "Relationship & client mgmt",
 "HR & admin",
-"Marketing & media",
 "Customer service"
+]
+},
+{
+"title": "Assistant Group Legal Affairs Manager",
+"company": "Alzayani Investments",
+"location": "Manama, Capital Governorate, Bahrain",
+"posted": "2026-12-17",
+"url": "https://bh.linkedin.com/jobs/view/assistant-group-legal-affairs-manager-at-alzayani-investments-4502351957",
+"id": "assistant group legal affairs manager|alzayani investments",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"KYC",
+"AML",
+"compliance",
+"financial crime",
+"internal control",
+"risk",
+"government relations",
+"legal",
+"lawyer"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/assistant-group-legal-affairs-manager-at-alzayani-investments-4502351957"
+},
+"families": [
+"Compliance, risk & audit",
+"HR & admin",
+"Legal"
 ]
 },
 {
@@ -3515,8 +3600,7 @@
 "relationship manager",
 "account manager",
 "sales executive",
-"business development",
-"marketing"
+"business development"
 ],
 "links": {
 "LinkedIn": "https://bh.linkedin.com/jobs/view/sales-executive-at-talabat-4486701541",
@@ -3525,8 +3609,7 @@
 "families": [
 "Compliance, risk & audit",
 "Relationship & client mgmt",
-"Sales & business dev",
-"Marketing & media"
+"Sales & business dev"
 ]
 },
 {
@@ -5045,27 +5128,6 @@
 ]
 },
 {
-"title": "Talent, Learning & Culture Manager",
-"company": "Red Sea Global Hospitality",
-"location": "Umluj, Tabuk, Saudi Arabia",
-"posted": "2026-12-17",
-"url": "https://sa.linkedin.com/jobs/view/talent-learning-culture-manager-at-red-sea-global-hospitality-4503480917",
-"id": "talent learning culture manager|red sea global hospitality|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"Any job"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/talent-learning-culture-manager-at-red-sea-global-hospitality-4503480917"
-},
-"families": [
-"Other"
-]
-},
-{
 "title": "Director Project Management Office",
 "company": "اتحاد المحامين والقانونيين في مصر والعالم",
 "location": "Riyadh, Saudi Arabia",
@@ -6035,6 +6097,29 @@
 ]
 },
 {
+"title": "Relationship Manager - Portfolio Coverage - Corporate Banking ( UAE National Role )",
+"company": "HSBC",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-17",
+"url": "https://portal.careers.hsbc.com/careers/job/563774612825746",
+"id": "relationship manager portfolio coverage corporate banking uae national role|hsbc|united arab emirates",
+"country": "United Arab Emirates",
+"sources": [
+"Employer careers (ATS)",
+"LinkedIn"
+],
+"roles": [
+"relationship manager"
+],
+"links": {
+"LinkedIn": "https://ae.linkedin.com/jobs/view/relationship-manager-portfolio-coverage-corporate-banking-uae-national-role-at-hsbc-4503747893",
+"Employer careers (ATS)": "https://portal.careers.hsbc.com/careers/job/563774612825746"
+},
+"families": [
+"Relationship & client mgmt"
+]
+},
+{
 "title": "Sr.Accountant",
 "company": "BUZ  |  Experiential Marketing, PR & Events Consultancy",
 "location": "Dubai, Dubai, United Arab Emirates",
@@ -6078,11 +6163,11 @@
 },
 {
 "title": "Senior Accountant",
-"company": "A1 Properties",
-"location": "Dubai, Dubai, United Arab Emirates",
+"company": "Invictus Investment Company PLC",
+"location": "Dubai, United Arab Emirates",
 "posted": "2026-12-17",
-"url": "https://ae.linkedin.com/jobs/view/senior-accountant-at-a1-properties-4502002253",
-"id": "senior accountant|a1 properties|united arab emirates",
+"url": "https://ae.linkedin.com/jobs/view/senior-accountant-at-invictus-investment-company-plc-4503479636",
+"id": "senior accountant|invictus investment company plc|united arab emirates",
 "country": "United Arab Emirates",
 "sources": [
 "LinkedIn"
@@ -6091,7 +6176,7 @@
 "accountant"
 ],
 "links": {
-"LinkedIn": "https://ae.linkedin.com/jobs/view/senior-accountant-at-a1-properties-4502002253"
+"LinkedIn": "https://ae.linkedin.com/jobs/view/senior-accountant-at-invictus-investment-company-plc-4503479636"
 },
 "families": [
 "Accounting & finance"
@@ -6113,27 +6198,6 @@
 ],
 "links": {
 "LinkedIn": "https://ae.linkedin.com/jobs/view/senior-hr-specialist-at-adecco-4503458737"
-},
-"families": [
-"HR & admin"
-]
-},
-{
-"title": "Human Resources Manager",
-"company": "Comlux",
-"location": "Dubai, United Arab Emirates",
-"posted": "2026-12-17",
-"url": "https://ae.linkedin.com/jobs/view/human-resources-manager-at-comlux-4503448625",
-"id": "human resources manager|comlux|united arab emirates",
-"country": "United Arab Emirates",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"HR"
-],
-"links": {
-"LinkedIn": "https://ae.linkedin.com/jobs/view/human-resources-manager-at-comlux-4503448625"
 },
 "families": [
 "HR & admin"
@@ -6434,27 +6498,6 @@
 ]
 },
 {
-"title": "Legal Advisor",
-"company": "VESLA MOTORS L.L.C",
-"location": "Dubai, Dubai, United Arab Emirates",
-"posted": "2026-12-17",
-"url": "https://ae.linkedin.com/jobs/view/legal-advisor-at-vesla-motors-l-l-c-4501672084",
-"id": "legal advisor|vesla motors l l c|united arab emirates",
-"country": "United Arab Emirates",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"legal"
-],
-"links": {
-"LinkedIn": "https://ae.linkedin.com/jobs/view/legal-advisor-at-vesla-motors-l-l-c-4501672084"
-},
-"families": [
-"Legal"
-]
-},
-{
 "title": "Director of Cyber Security",
 "company": "Confidential Government Entity",
 "location": "Doha, Qatar",
@@ -6494,6 +6537,29 @@
 },
 "families": [
 "Other"
+]
+},
+{
+"title": "Legal Specialist",
+"company": "Hamad International Airport",
+"location": "Doha, Qatar",
+"posted": "2026-12-17",
+"url": "https://qa.linkedin.com/jobs/view/legal-specialist-at-hamad-international-airport-4501683899",
+"id": "legal specialist|hamad international airport|qatar",
+"country": "Qatar",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"Any job",
+"legal"
+],
+"links": {
+"LinkedIn": "https://qa.linkedin.com/jobs/view/legal-specialist-at-hamad-international-airport-4501683899"
+},
+"families": [
+"Other",
+"Legal"
 ]
 },
 {
@@ -6686,6 +6752,27 @@
 ],
 "links": {
 "LinkedIn": "https://qa.linkedin.com/jobs/view/f-pa-analyst-at-conocophillips-4494941641"
+},
+"families": [
+"Accounting & finance"
+]
+},
+{
+"title": "BUDGET ANALYST",
+"company": "QatarEnergy",
+"location": "Doha, Doha, Qatar",
+"posted": "2026-12-17",
+"url": "https://qa.linkedin.com/jobs/view/budget-analyst-at-qatarenergy-4466841409",
+"id": "budget analyst|qatarenergy|qatar",
+"country": "Qatar",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"accountant"
+],
+"links": {
+"LinkedIn": "https://qa.linkedin.com/jobs/view/budget-analyst-at-qatarenergy-4466841409"
 },
 "families": [
 "Accounting & finance"
@@ -6903,27 +6990,6 @@
 ]
 },
 {
-"title": "Lecturer/Senior Lecturer, Chemistry",
-"company": "University of Doha for Science & Technology",
-"location": "Doha, Qatar",
-"posted": "2026-12-17",
-"url": "https://qa.linkedin.com/jobs/view/lecturer-senior-lecturer-chemistry-at-university-of-doha-for-science-technology-4503415394",
-"id": "lecturer senior lecturer chemistry|university of doha for science technology|qatar",
-"country": "Qatar",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"teacher"
-],
-"links": {
-"LinkedIn": "https://qa.linkedin.com/jobs/view/lecturer-senior-lecturer-chemistry-at-university-of-doha-for-science-technology-4503415394"
-},
-"families": [
-"Education"
-]
-},
-{
 "title": "Early Years Teacher (Feb 2027 start)",
 "company": "Nord Anglia International School Al Khor",
 "location": "Al Khor, Al Khor and Al Thakhira, Qatar",
@@ -7023,27 +7089,6 @@
 ],
 "links": {
 "LinkedIn": "https://qa.linkedin.com/jobs/view/legal-specialist-at-qatar-airways-4502363752"
-},
-"families": [
-"Legal"
-]
-},
-{
-"title": "Legal Specialist",
-"company": "Hamad International Airport",
-"location": "Doha, Qatar",
-"posted": "2026-12-17",
-"url": "https://qa.linkedin.com/jobs/view/legal-specialist-at-hamad-international-airport-4501683899",
-"id": "legal specialist|hamad international airport|qatar",
-"country": "Qatar",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"legal"
-],
-"links": {
-"LinkedIn": "https://qa.linkedin.com/jobs/view/legal-specialist-at-hamad-international-airport-4501683899"
 },
 "families": [
 "Legal"
@@ -7291,6 +7336,27 @@
 ]
 },
 {
+"title": "EHS Officer",
+"company": "Larsen & Toubro",
+"location": "Kuwait",
+"posted": "2026-12-17",
+"url": "https://kw.linkedin.com/jobs/view/ehs-officer-at-larsen-toubro-4479269654",
+"id": "ehs officer|larsen toubro|kuwait",
+"country": "Kuwait",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"compliance"
+],
+"links": {
+"LinkedIn": "https://kw.linkedin.com/jobs/view/ehs-officer-at-larsen-toubro-4479269654"
+},
+"families": [
+"Compliance, risk & audit"
+]
+},
+{
 "title": "Enterprise Senior Account Manager",
 "company": "stc Kuwait",
 "location": "Kuwait City Metropolitan Area",
@@ -7396,12 +7462,12 @@
 ]
 },
 {
-"title": "Network & IT NOC Senior Engineer",
+"title": "SI Senior Computing Engineer",
 "company": "stc Kuwait",
 "location": "Kuwait City Metropolitan Area",
 "posted": "2026-12-17",
-"url": "https://kw.linkedin.com/jobs/view/network-it-noc-senior-engineer-at-stc-kuwait-4503482140",
-"id": "network it noc senior engineer|stc kuwait|kuwait",
+"url": "https://kw.linkedin.com/jobs/view/si-senior-computing-engineer-at-stc-kuwait-4503480033",
+"id": "si senior computing engineer|stc kuwait|kuwait",
 "country": "Kuwait",
 "sources": [
 "LinkedIn"
@@ -7411,7 +7477,7 @@
 "engineer"
 ],
 "links": {
-"LinkedIn": "https://kw.linkedin.com/jobs/view/network-it-noc-senior-engineer-at-stc-kuwait-4503482140"
+"LinkedIn": "https://kw.linkedin.com/jobs/view/si-senior-computing-engineer-at-stc-kuwait-4503480033"
 },
 "families": [
 "IT & software",
@@ -7440,12 +7506,12 @@
 ]
 },
 {
-"title": "SI Senior Computing Engineer",
+"title": "Network & IT NOC Senior Engineer",
 "company": "stc Kuwait",
 "location": "Kuwait City Metropolitan Area",
 "posted": "2026-12-17",
-"url": "https://kw.linkedin.com/jobs/view/si-senior-computing-engineer-at-stc-kuwait-4503480033",
-"id": "si senior computing engineer|stc kuwait|kuwait",
+"url": "https://kw.linkedin.com/jobs/view/network-it-noc-senior-engineer-at-stc-kuwait-4503482140",
+"id": "network it noc senior engineer|stc kuwait|kuwait",
 "country": "Kuwait",
 "sources": [
 "LinkedIn"
@@ -7454,7 +7520,7 @@
 "engineer"
 ],
 "links": {
-"LinkedIn": "https://kw.linkedin.com/jobs/view/si-senior-computing-engineer-at-stc-kuwait-4503480033"
+"LinkedIn": "https://kw.linkedin.com/jobs/view/network-it-noc-senior-engineer-at-stc-kuwait-4503482140"
 },
 "families": [
 "Engineering & technical"
@@ -7649,6 +7715,27 @@
 },
 "families": [
 "Hospitality & F&B"
+]
+},
+{
+"title": "Sales Associate",
+"company": "Apparel Group",
+"location": "Kuwait",
+"posted": "2026-12-17",
+"url": "https://kw.linkedin.com/jobs/view/sales-associate-at-apparel-group-4479524691",
+"id": "sales associate|apparel group|kuwait",
+"country": "Kuwait",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"retail"
+],
+"links": {
+"LinkedIn": "https://kw.linkedin.com/jobs/view/sales-associate-at-apparel-group-4479524691"
+},
+"families": [
+"Retail"
 ]
 },
 {
@@ -7866,6 +7953,27 @@
 ]
 },
 {
+"title": "Site EHS Officer (Omani National) @Siemens Mobility Oman",
+"company": "Siemens",
+"location": "Sohar, Al Batinah North Governorate, Oman",
+"posted": "2026-12-17",
+"url": "https://om.linkedin.com/jobs/view/site-ehs-officer-omani-national-%40siemens-mobility-oman-at-siemens-4469473448",
+"id": "site ehs officer omani national siemens mobility oman|siemens|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"compliance"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/site-ehs-officer-omani-national-%40siemens-mobility-oman-at-siemens-4469473448"
+},
+"families": [
+"Compliance, risk & audit"
+]
+},
+{
 "title": "Sales Account Manager - Property",
 "company": "dubizzle Oman",
 "location": "Muscat, Masqaţ, Oman",
@@ -7973,27 +8081,6 @@
 ]
 },
 {
-"title": "Senior Application Engineer",
-"company": "Netcracker Technology",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-17",
-"url": "https://om.linkedin.com/jobs/view/senior-application-engineer-at-netcracker-technology-4503798087",
-"id": "senior application engineer|netcracker technology|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"IT"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/senior-application-engineer-at-netcracker-technology-4503798087"
-},
-"families": [
-"IT & software"
-]
-},
-{
 "title": "Data Architect –Data Migration from Netcracker  BSS",
 "company": "TAT IT Technolgies",
 "location": "Muscat, Masqaţ, Oman",
@@ -8012,6 +8099,71 @@
 },
 "families": [
 "IT & software"
+]
+},
+{
+"title": "Geotechnical Engineer",
+"company": "WSP in the Middle East",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-17",
+"url": "https://om.linkedin.com/jobs/view/geotechnical-engineer-at-wsp-in-the-middle-east-4476459206",
+"id": "geotechnical engineer|wsp in the middle east|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer",
+"remote"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/geotechnical-engineer-at-wsp-in-the-middle-east-4476459206"
+},
+"families": [
+"Engineering & technical",
+"Other"
+]
+},
+{
+"title": "Engineer II",
+"company": "Aloft Hotels",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-17",
+"url": "https://om.linkedin.com/jobs/view/engineer-ii-at-aloft-hotels-4502498094",
+"id": "engineer ii|aloft hotels|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/engineer-ii-at-aloft-hotels-4502498094"
+},
+"families": [
+"Engineering & technical"
+]
+},
+{
+"title": "Senior IPA Engineer",
+"company": "Rihal",
+"location": "Masqaţ, Oman",
+"posted": "2026-12-17",
+"url": "https://om.linkedin.com/jobs/view/senior-ipa-engineer-at-rihal-4501639643",
+"id": "senior ipa engineer|rihal|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/senior-ipa-engineer-at-rihal-4501639643"
+},
+"families": [
+"Engineering & technical"
 ]
 },
 {
@@ -8097,71 +8249,6 @@
 },
 "families": [
 "Retail"
-]
-},
-{
-"title": "Senior Associate",
-"company": "Kennedys",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-17",
-"url": "https://om.linkedin.com/jobs/view/senior-associate-at-kennedys-4503738393",
-"id": "senior associate|kennedys|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"legal",
-"remote"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/senior-associate-at-kennedys-4503738393"
-},
-"families": [
-"Legal",
-"Other"
-]
-},
-{
-"title": "SDR",
-"company": "Kanz",
-"location": "Medina, Al Madinah, Saudi Arabia",
-"posted": "2026-12-17",
-"url": "https://sa.linkedin.com/jobs/view/sdr-at-kanz-4503912722",
-"id": "sdr|kanz|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/sdr-at-kanz-4503912722"
-},
-"families": [
-"Other"
-]
-},
-{
-"title": "Sales development representative (SDR)",
-"company": "Kanz",
-"location": "Buraydah, Al Qasim, Saudi Arabia",
-"posted": "2026-12-17",
-"url": "https://sa.linkedin.com/jobs/view/sales-development-representative-sdr-at-kanz-4503917414",
-"id": "sales development representative sdr|kanz|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/sales-development-representative-sdr-at-kanz-4503917414"
-},
-"families": [
-"Other"
 ]
 },
 {
@@ -8312,12 +8399,12 @@
 ]
 },
 {
-"title": "Geotechnical Engineer",
-"company": "WSP in the Middle East",
+"title": "Senior Associate",
+"company": "Kennedys",
 "location": "Muscat, Masqaţ, Oman",
 "posted": "2026-12-17",
-"url": "https://om.linkedin.com/jobs/view/geotechnical-engineer-at-wsp-in-the-middle-east-4476459206",
-"id": "geotechnical engineer|wsp in the middle east|oman",
+"url": "https://om.linkedin.com/jobs/view/senior-associate-at-kennedys-4503738393",
+"id": "senior associate|kennedys|oman",
 "country": "Oman",
 "sources": [
 "LinkedIn"
@@ -8326,7 +8413,7 @@
 "remote"
 ],
 "links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/geotechnical-engineer-at-wsp-in-the-middle-east-4476459206"
+"LinkedIn": "https://om.linkedin.com/jobs/view/senior-associate-at-kennedys-4503738393"
 },
 "families": [
 "Other"
@@ -8493,6 +8580,7 @@
 "roles": [
 "banking operations",
 "payments operations",
+"trade finance",
 "treasury operations",
 "bank",
 "KYC",
@@ -8711,58 +8799,6 @@
 },
 "families": [
 "Banking & finance ops"
-]
-},
-{
-"title": "Field Operator I",
-"company": "Enerflex Ltd.",
-"location": "Riffa, Southern Governorate, Bahrain",
-"posted": "2026-12-16",
-"url": "https://bh.linkedin.com/jobs/view/field-operator-i-at-enerflex-ltd-4484690866",
-"id": "field operator i|enerflex ltd",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"settlement",
-"technician"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/field-operator-i-at-enerflex-ltd-4484690866"
-},
-"families": [
-"Banking & finance ops",
-"Engineering & technical"
-]
-},
-{
-"title": "Lead Field Service Rep",
-"company": "Nalco Water, An Ecolab Company",
-"location": "Manama, Capital Governorate, Bahrain",
-"posted": "2026-12-16",
-"url": "https://bh.linkedin.com/jobs/view/lead-field-service-rep-at-nalco-water-an-ecolab-company-4494107931",
-"id": "lead field service rep|nalco water an ecolab company",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"settlement",
-"mechanical engineer",
-"electrical engineer",
-"civil engineer",
-"project engineer",
-"technician",
-"project manager"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/lead-field-service-rep-at-nalco-water-an-ecolab-company-4494107931"
-},
-"families": [
-"Banking & finance ops",
-"Engineering & technical",
-"Project & management"
 ]
 },
 {
@@ -9098,6 +9134,54 @@
 ]
 },
 {
+"title": "Lead Field Service Rep",
+"company": "Nalco Water, An Ecolab Company",
+"location": "Manama, Capital Governorate, Bahrain",
+"posted": "2026-12-16",
+"url": "https://bh.linkedin.com/jobs/view/lead-field-service-rep-at-nalco-water-an-ecolab-company-4494107931",
+"id": "lead field service rep|nalco water an ecolab company",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"mechanical engineer",
+"electrical engineer",
+"civil engineer",
+"project engineer",
+"technician",
+"project manager"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/lead-field-service-rep-at-nalco-water-an-ecolab-company-4494107931"
+},
+"families": [
+"Engineering & technical",
+"Project & management"
+]
+},
+{
+"title": "Field Operator I",
+"company": "Enerflex Ltd.",
+"location": "Riffa, Southern Governorate, Bahrain",
+"posted": "2026-12-16",
+"url": "https://bh.linkedin.com/jobs/view/field-operator-i-at-enerflex-ltd-4484690866",
+"id": "field operator i|enerflex ltd",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"technician"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/field-operator-i-at-enerflex-ltd-4484690866"
+},
+"families": [
+"Engineering & technical"
+]
+},
+{
 "title": "Manama, Bahrain: Freelance | (Corporate) Event Host",
 "company": "Goodera",
 "location": "Manama, Capital Governorate, Bahrain",
@@ -9226,6 +9310,27 @@
 "families": [
 "Other",
 "IT & software"
+]
+},
+{
+"title": "Dimensional Engineer",
+"company": "Lucid Motors Middle East",
+"location": "King Abdullah Economic City, Makkah, Saudi Arabia",
+"posted": "2026-12-16",
+"url": "https://sa.linkedin.com/jobs/view/dimensional-engineer-at-lucid-motors-middle-east-4502113392",
+"id": "dimensional engineer|lucid motors middle east|saudi arabia",
+"country": "Saudi Arabia",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"Any job"
+],
+"links": {
+"LinkedIn": "https://sa.linkedin.com/jobs/view/dimensional-engineer-at-lucid-motors-middle-east-4502113392"
+},
+"families": [
+"Other"
 ]
 },
 {
@@ -9905,6 +10010,27 @@
 ]
 },
 {
+"title": "General Accountant",
+"company": "Nord Anglia International School Abu Dhabi",
+"location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+"posted": "2026-12-16",
+"url": "https://ae.linkedin.com/jobs/view/general-accountant-at-nord-anglia-international-school-abu-dhabi-4502115484",
+"id": "general accountant|nord anglia international school abu dhabi|united arab emirates",
+"country": "United Arab Emirates",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"accountant"
+],
+"links": {
+"LinkedIn": "https://ae.linkedin.com/jobs/view/general-accountant-at-nord-anglia-international-school-abu-dhabi-4502115484"
+},
+"families": [
+"Accounting & finance"
+]
+},
+{
 "title": "JDL-HRBP-UAE",
 "company": "JD.COM",
 "location": "Dubai, Dubai, United Arab Emirates",
@@ -10136,27 +10262,6 @@
 ]
 },
 {
-"title": "Registered Nurse- IVF",
-"company": "FutureLife",
-"location": "Abu Dhabi Emirate, United Arab Emirates",
-"posted": "2026-12-16",
-"url": "https://ae.linkedin.com/jobs/view/registered-nurse-ivf-at-futurelife-4502111224",
-"id": "registered nurse ivf|futurelife|united arab emirates",
-"country": "United Arab Emirates",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"nurse"
-],
-"links": {
-"LinkedIn": "https://ae.linkedin.com/jobs/view/registered-nurse-ivf-at-futurelife-4502111224"
-},
-"families": [
-"Healthcare"
-]
-},
-{
 "title": "Barista - The St. Regis Downtown Dubai",
 "company": "St. Regis Hotels & Resorts",
 "location": "Dubai, Dubai, United Arab Emirates",
@@ -10340,6 +10445,27 @@
 ],
 "links": {
 "LinkedIn": "https://ae.linkedin.com/jobs/view/general-counsel-at-confidential-4503097155"
+},
+"families": [
+"Legal"
+]
+},
+{
+"title": "Legal Counsel – Commercial & Corporate (Shipping)",
+"company": "Tura Executive",
+"location": "Dubai, United Arab Emirates",
+"posted": "2026-12-16",
+"url": "https://ae.linkedin.com/jobs/view/legal-counsel-%E2%80%93-commercial-corporate-shipping-at-tura-executive-4501148336",
+"id": "legal counsel commercial corporate shipping|tura executive|united arab emirates",
+"country": "United Arab Emirates",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"legal"
+],
+"links": {
+"LinkedIn": "https://ae.linkedin.com/jobs/view/legal-counsel-%E2%80%93-commercial-corporate-shipping-at-tura-executive-4501148336"
 },
 "families": [
 "Legal"
@@ -11053,27 +11179,6 @@
 ]
 },
 {
-"title": "Technical Manager",
-"company": "Guildhall | The #1 Ranked Executive Search & Recruitment Agency in Dubai, UAE",
-"location": "Kuwait City Metropolitan Area",
-"posted": "2026-12-16",
-"url": "https://kw.linkedin.com/jobs/view/technical-manager-at-guildhall-the-%231-ranked-executive-search-recruitment-agency-in-dubai-uae-4503049568",
-"id": "technical manager|guildhall the 1 ranked executive search recruitment agency in dubai uae|kuwait",
-"country": "Kuwait",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"project manager"
-],
-"links": {
-"LinkedIn": "https://kw.linkedin.com/jobs/view/technical-manager-at-guildhall-the-%231-ranked-executive-search-recruitment-agency-in-dubai-uae-4503049568"
-},
-"families": [
-"Project & management"
-]
-},
-{
 "title": "EY Muscat - Tax GCR Consultant",
 "company": "EY",
 "location": "Muscat, Masqaţ, Oman",
@@ -11087,8 +11192,7 @@
 "roles": [
 "Any job",
 "compliance",
-"accountant",
-"legal"
+"accountant"
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/ey-muscat-tax-gcr-consultant-at-ey-4484683941"
@@ -11096,8 +11200,7 @@
 "families": [
 "Other",
 "Compliance, risk & audit",
-"Accounting & finance",
-"Legal"
+"Accounting & finance"
 ]
 },
 {
@@ -11533,48 +11636,6 @@
 ]
 },
 {
-"title": "Legal Associate",
-"company": "Oman Vehicle Industry | العُمانية لصناعة المركبات",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-16",
-"url": "https://om.linkedin.com/jobs/view/legal-associate-at-oman-vehicle-industry-%D8%A7%D9%84%D8%B9%D9%8F%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-4501127487",
-"id": "legal associate|oman vehicle industry|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"legal"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/legal-associate-at-oman-vehicle-industry-%D8%A7%D9%84%D8%B9%D9%8F%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-4501127487"
-},
-"families": [
-"Legal"
-]
-},
-{
-"title": "Manager, Contracts",
-"company": "Worley",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-16",
-"url": "https://om.linkedin.com/jobs/view/manager-contracts-at-worley-4483717229",
-"id": "manager contracts|worley|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"legal"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/manager-contracts-at-worley-4483717229"
-},
-"families": [
-"Legal"
-]
-},
-{
 "title": "Senior Program Specialist - Omani Nationals Only",
 "company": "Honeywell Technologies",
 "location": "Muscat, Masqaţ, Oman",
@@ -11735,8 +11796,8 @@
 "roles": [
 "banking operations",
 "payments operations",
-"settlement",
 "credit operations",
+"trade finance",
 "treasury operations",
 "bank",
 "KYC",
@@ -11779,7 +11840,6 @@
 "operations analyst",
 "back office",
 "payments operations",
-"settlement",
 "credit operations",
 "bank",
 "financial crime",
@@ -11862,7 +11922,6 @@
 "banking operations",
 "operations analyst",
 "payments operations",
-"settlement",
 "reconciliation",
 "treasury operations",
 "AML",
@@ -12058,7 +12117,6 @@
 "finance officer",
 "financial analyst",
 "data analyst",
-"marketing",
 "procurement",
 "supply chain"
 ],
@@ -12069,7 +12127,6 @@
 "Banking & finance ops",
 "Accounting & finance",
 "IT & software",
-"Marketing & media",
 "Logistics & supply chain"
 ]
 },
@@ -12086,7 +12143,6 @@
 ],
 "roles": [
 "back office",
-"settlement",
 "compliance",
 "risk",
 "government relations",
@@ -12151,7 +12207,6 @@
 ],
 "roles": [
 "payments operations",
-"settlement",
 "compliance",
 "risk",
 "medical",
@@ -12427,32 +12482,6 @@
 "Sales & business dev",
 "Retail",
 "Project & management"
-]
-},
-{
-"title": "Director HR – Bahrain",
-"company": "DHL Express",
-"location": "Muharraq, Muharraq Governorate, Bahrain",
-"posted": "2026-12-15",
-"url": "https://bh.linkedin.com/jobs/view/director-hr-%E2%80%93-bahrain-at-dhl-express-4501969510",
-"id": "director hr bahrain|dhl express",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"payroll",
-"HR operations",
-"HR officer",
-"recruiter",
-"supply chain"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/director-hr-%E2%80%93-bahrain-at-dhl-express-4501969510"
-},
-"families": [
-"HR & admin",
-"Logistics & supply chain"
 ]
 },
 {
@@ -12813,30 +12842,6 @@
 ]
 },
 {
-"title": "Social Media Executive",
-"company": "Sharaf DG",
-"location": "Bahrain",
-"posted": "2026-12-15",
-"url": "https://bh.linkedin.com/jobs/view/social-media-executive-at-sharaf-dg-4486195237",
-"id": "social media executive|sharaf dg",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"marketing",
-"digital marketing",
-"graphic designer",
-"social media"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/social-media-executive-at-sharaf-dg-4486195237"
-},
-"families": [
-"Marketing & media"
-]
-},
-{
 "title": "Global Head of Brand Marketing",
 "company": "Binance",
 "location": "Hong Kong; Malaysia; Taiwan; United Arab Emirates; United Kingdom",
@@ -12853,6 +12858,29 @@
 ],
 "links": {
 "Employer careers (ATS)": "https://job-boards.eu.greenhouse.io/binance/jobs/5076301101"
+},
+"families": [
+"Marketing & media"
+]
+},
+{
+"title": "Social Media Executive",
+"company": "Sharaf DG",
+"location": "Bahrain",
+"posted": "2026-12-15",
+"url": "https://bh.linkedin.com/jobs/view/social-media-executive-at-sharaf-dg-4486195237",
+"id": "social media executive|sharaf dg",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"digital marketing",
+"graphic designer",
+"social media"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/social-media-executive-at-sharaf-dg-4486195237"
 },
 "families": [
 "Marketing & media"
@@ -12903,6 +12931,31 @@
 },
 "families": [
 "Customer service"
+]
+},
+{
+"title": "Midwife",
+"company": "Bapco Energies",
+"location": "Awali, Southern Governorate, Bahrain",
+"posted": "2026-12-15",
+"url": "https://iadygs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100594",
+"id": "midwife|bapco energies",
+"country": "Bahrain",
+"sources": [
+"Employer careers (ATS)",
+"LinkedIn"
+],
+"roles": [
+"nurse",
+"doctor",
+"medical"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/midwife-at-bapco-energies-4478518104",
+"Employer careers (ATS)": "https://iadygs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100594"
+},
+"families": [
+"Healthcare"
 ]
 },
 {
@@ -13316,27 +13369,6 @@
 ]
 },
 {
-"title": "Senior Manager - Residential Marketing",
-"company": "Red Sea Global",
-"location": "Riyadh, Riyadh, Saudi Arabia",
-"posted": "2026-12-15",
-"url": "https://sa.linkedin.com/jobs/view/senior-manager-residential-marketing-at-red-sea-global-4500704156",
-"id": "senior manager residential marketing|red sea global|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"marketing"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/senior-manager-residential-marketing-at-red-sea-global-4500704156"
-},
-"families": [
-"Marketing & media"
-]
-},
-{
 "title": "Guest Relations Agent \"Chinese Speaker\" - Fairmont The Red Sea (Saudi National)",
 "company": "Fairmont Hotels & Resorts",
 "location": "Hail Region",
@@ -13457,27 +13489,6 @@
 ],
 "links": {
 "LinkedIn": "https://sa.linkedin.com/jobs/view/director-%E2%80%93-e-commerce-fulfillment-riyadh-at-chalhoub-group-4484393297"
-},
-"families": [
-"Logistics & supply chain"
-]
-},
-{
-"title": "Logistics Manager – Jeddah",
-"company": "Power Tower Company",
-"location": "Jiddah, Makkah, Saudi Arabia",
-"posted": "2026-12-15",
-"url": "https://sa.linkedin.com/jobs/view/logistics-manager-%E2%80%93-jeddah-at-power-tower-company-4502630197",
-"id": "logistics manager jeddah|power tower company|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"logistics"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/logistics-manager-%E2%80%93-jeddah-at-power-tower-company-4502630197"
 },
 "families": [
 "Logistics & supply chain"
@@ -15154,27 +15165,6 @@
 ]
 },
 {
-"title": "Operations Manager",
-"company": "Sindbad Plus",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-15",
-"url": "https://om.linkedin.com/jobs/view/operations-manager-at-sindbad-plus-4499967370",
-"id": "operations manager|sindbad plus|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"operations"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/operations-manager-at-sindbad-plus-4499967370"
-},
-"families": [
-"Banking & finance ops"
-]
-},
-{
 "title": "HSE Engineer_Renewable Energy(Duqm)",
 "company": "WSP in the Middle East",
 "location": "Muscat, Masqaţ, Oman",
@@ -15326,6 +15316,48 @@
 ]
 },
 {
+"title": "Principal Mechanical Engineer (Static Equipment Engineer)",
+"company": "Worley",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-15",
+"url": "https://om.linkedin.com/jobs/view/principal-mechanical-engineer-static-equipment-engineer-at-worley-4493681713",
+"id": "principal mechanical engineer static equipment engineer|worley|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/principal-mechanical-engineer-static-equipment-engineer-at-worley-4493681713"
+},
+"families": [
+"Engineering & technical"
+]
+},
+{
+"title": "Principal Project Engineer -Well Pads",
+"company": "Worley",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-15",
+"url": "https://om.linkedin.com/jobs/view/principal-project-engineer-well-pads-at-worley-4493669934",
+"id": "principal project engineer well pads|worley|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/principal-project-engineer-well-pads-at-worley-4493669934"
+},
+"families": [
+"Engineering & technical"
+]
+},
+{
 "title": "M2530: Inside Sales Representative-Senior",
 "company": "FedEx",
 "location": "Muscat, Masqaţ, Oman",
@@ -15379,34 +15411,15 @@
 "LinkedIn"
 ],
 "roles": [
-"customer service"
+"customer service",
+"hotel"
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/reservation-agent-at-ihg-hotels-resorts-4500720317"
 },
 "families": [
-"Customer service"
-]
-},
-{
-"title": "Legal Associate",
-"company": "Decree",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-15",
-"url": "https://om.linkedin.com/jobs/view/legal-associate-at-decree-4500363700",
-"id": "legal associate|decree|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"legal"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/legal-associate-at-decree-4500363700"
-},
-"families": [
-"Legal"
+"Customer service",
+"Hospitality & F&B"
 ]
 },
 {
@@ -15557,27 +15570,6 @@
 ]
 },
 {
-"title": "Relationship Manager - Portfolio Coverage - Corporate Banking ( UAE National Role )",
-"company": "HSBC",
-"location": "Dubai, Dubai, United Arab Emirates",
-"posted": "2026-12-15",
-"url": "https://portal.careers.hsbc.com/careers/job/563774612825746",
-"id": "relationship manager portfolio coverage corporate banking uae national role|hsbc|united arab emirates",
-"country": "United Arab Emirates",
-"sources": [
-"Employer careers (ATS)"
-],
-"roles": [
-"Any job"
-],
-"links": {
-"Employer careers (ATS)": "https://portal.careers.hsbc.com/careers/job/563774612825746"
-},
-"families": [
-"Other"
-]
-},
-{
 "title": "Sr. Government Relations Officer",
 "company": "talabat / Delivery Hero",
 "location": "Doha, Qatar",
@@ -15635,7 +15627,6 @@
 "operations officer",
 "back office",
 "payments operations",
-"settlement",
 "reconciliation",
 "credit administration",
 "credit operations",
@@ -15688,7 +15679,6 @@
 "banking operations",
 "back office",
 "payments operations",
-"settlement",
 "reconciliation",
 "treasury operations",
 "compliance",
@@ -15785,7 +15775,6 @@
 "roles": [
 "operations officer",
 "operations analyst",
-"back office",
 "reconciliation",
 "mechanical engineer",
 "civil engineer",
@@ -15818,7 +15807,6 @@
 "roles": [
 "operations analyst",
 "back office",
-"settlement",
 "reconciliation",
 "treasury operations",
 "audit",
@@ -15906,29 +15894,6 @@
 ]
 },
 {
-"title": "Cashier",
-"company": "Apparel Group",
-"location": "Bahrain",
-"posted": "2026-12-14",
-"url": "https://bh.linkedin.com/jobs/view/cashier-at-apparel-group-4485967414",
-"id": "cashier|apparel group",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"settlement",
-"cashier"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/cashier-at-apparel-group-4485967414"
-},
-"families": [
-"Banking & finance ops",
-"Retail"
-]
-},
-{
 "title": "Senior | Audit | Audit & Assurance | Bahrain FY27",
 "company": "ACCA Careers",
 "location": "Manama, Capital Governorate, Bahrain",
@@ -15957,6 +15922,39 @@
 "Banking & finance ops",
 "Compliance, risk & audit",
 "Accounting & finance"
+]
+},
+{
+"title": "Execution Director",
+"company": "Fives",
+"location": "Askar, Southern Governorate, Bahrain",
+"posted": "2026-12-14",
+"url": "https://bh.linkedin.com/jobs/view/execution-director-at-fives-4493771648",
+"id": "execution director|fives",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"trade finance",
+"mechanical engineer",
+"electrical engineer",
+"civil engineer",
+"project engineer",
+"logistics",
+"procurement",
+"supply chain",
+"project manager",
+"operations manager"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/execution-director-at-fives-4493771648"
+},
+"families": [
+"Banking & finance ops",
+"Engineering & technical",
+"Logistics & supply chain",
+"Project & management"
 ]
 },
 {
@@ -16084,7 +16082,6 @@
 "account manager",
 "sales executive",
 "business development",
-"marketing",
 "digital marketing",
 "call centre"
 ],
@@ -16369,37 +16366,6 @@
 ]
 },
 {
-"title": "Execution Director",
-"company": "Fives",
-"location": "Askar, Southern Governorate, Bahrain",
-"posted": "2026-12-14",
-"url": "https://bh.linkedin.com/jobs/view/execution-director-at-fives-4493771648",
-"id": "execution director|fives",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"mechanical engineer",
-"electrical engineer",
-"civil engineer",
-"project engineer",
-"logistics",
-"procurement",
-"supply chain",
-"project manager",
-"operations manager"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/execution-director-at-fives-4493771648"
-},
-"families": [
-"Engineering & technical",
-"Logistics & supply chain",
-"Project & management"
-]
-},
-{
 "title": "Electrician",
 "company": "The Ritz-Carlton Hotel Company, L.L.C.",
 "location": "Manama, Capital Governorate, Bahrain",
@@ -16465,7 +16431,6 @@
 "LinkedIn"
 ],
 "roles": [
-"marketing",
 "digital marketing",
 "graphic designer",
 "social media"
@@ -16882,6 +16847,27 @@
 ]
 },
 {
+"title": "Commis 2",
+"company": "Sheraton Hotels & Resorts",
+"location": "Manama, Capital Governorate, Bahrain",
+"posted": "2026-12-14",
+"url": "https://bh.linkedin.com/jobs/view/commis-2-at-sheraton-hotels-resorts-4454435011",
+"id": "commis 2|sheraton hotels resorts",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"chef"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/commis-2-at-sheraton-hotels-resorts-4454435011"
+},
+"families": [
+"Hospitality & F&B"
+]
+},
+{
 "title": "Sales Associate Bahrain - Part Time",
 "company": "Christian Dior Couture",
 "location": "Bahrain",
@@ -16902,6 +16888,27 @@
 },
 "families": [
 "Hospitality & F&B",
+"Retail"
+]
+},
+{
+"title": "Cashier",
+"company": "Apparel Group",
+"location": "Bahrain",
+"posted": "2026-12-14",
+"url": "https://bh.linkedin.com/jobs/view/cashier-at-apparel-group-4485967414",
+"id": "cashier|apparel group",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"cashier"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/cashier-at-apparel-group-4485967414"
+},
+"families": [
 "Retail"
 ]
 },
@@ -17556,6 +17563,27 @@
 },
 "families": [
 "Legal"
+]
+},
+{
+"title": "Painter / Polisher",
+"company": "Marriott International",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-14",
+"url": "https://ae.linkedin.com/jobs/view/painter-polisher-at-marriott-international-4497749037",
+"id": "painter polisher|marriott international|united arab emirates",
+"country": "United Arab Emirates",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"Any job"
+],
+"links": {
+"LinkedIn": "https://ae.linkedin.com/jobs/view/painter-polisher-at-marriott-international-4497749037"
+},
+"families": [
+"Other"
 ]
 },
 {
@@ -18615,27 +18643,6 @@
 ]
 },
 {
-"title": "F&B Service Expert (Server - Spice Market)",
-"company": "W Hotels",
-"location": "Doha, Qatar",
-"posted": "2026-12-14",
-"url": "https://qa.linkedin.com/jobs/view/f-b-service-expert-server-spice-market-at-w-hotels-4495907056",
-"id": "f b service expert server spice market|w hotels|qatar",
-"country": "Qatar",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"hotel"
-],
-"links": {
-"LinkedIn": "https://qa.linkedin.com/jobs/view/f-b-service-expert-server-spice-market-at-w-hotels-4495907056"
-},
-"families": [
-"Hospitality & F&B"
-]
-},
-{
 "title": "Sales Associate",
 "company": "Apparel Group",
 "location": "Doha, Doha, Qatar",
@@ -19156,15 +19163,13 @@
 "LinkedIn"
 ],
 "roles": [
-"compliance",
-"legal"
+"compliance"
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/product-regulatory-analyst-at-goodman-masson-oman-4500994082"
 },
 "families": [
-"Compliance, risk & audit",
-"Legal"
+"Compliance, risk & audit"
 ]
 },
 {
@@ -19251,27 +19256,6 @@
 "families": [
 "Accounting & finance",
 "Retail"
-]
-},
-{
-"title": "Finance Manager",
-"company": "Annonymous",
-"location": "Salalah, Dhofar Governorate, Oman",
-"posted": "2026-12-14",
-"url": "https://om.linkedin.com/jobs/view/finance-manager-at-annonymous-4499932929",
-"id": "finance manager|annonymous|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"accountant"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/finance-manager-at-annonymous-4499932929"
-},
-"families": [
-"Accounting & finance"
 ]
 },
 {
@@ -19531,48 +19515,6 @@
 ]
 },
 {
-"title": "CONTRACT & PROCUREMENT LEAD",
-"company": "AJYAL HR Solutions & Services",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-14",
-"url": "https://om.linkedin.com/jobs/view/contract-procurement-lead-at-ajyal-hr-solutions-services-4500955470",
-"id": "contract procurement lead|ajyal hr solutions services|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"legal"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/contract-procurement-lead-at-ajyal-hr-solutions-services-4500955470"
-},
-"families": [
-"Legal"
-]
-},
-{
-"title": "Internal Audit Officer",
-"company": "Airswift",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-14",
-"url": "https://om.linkedin.com/jobs/view/internal-audit-officer-at-airswift-4501937380",
-"id": "internal audit officer|airswift|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"legal"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/internal-audit-officer-at-airswift-4501937380"
-},
-"families": [
-"Legal"
-]
-},
-{
 "title": "Environmental Protection Specialist - Expeditionary Civilian (EC)",
 "company": "DLA Careers",
 "location": "Kuwait City, Al Asimah, Kuwait",
@@ -19779,6 +19721,7 @@
 "payments operations",
 "credit administration",
 "credit operations",
+"trade finance",
 "treasury operations",
 "bank",
 "KYC",
@@ -19835,6 +19778,36 @@
 "Retail",
 "Logistics & supply chain",
 "Project & management"
+]
+},
+{
+"title": "Business Support Administrator",
+"company": "Bapco Energies",
+"location": "Awali, Southern Governorate, Bahrain",
+"posted": "2026-12-13",
+"url": "https://iadygs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100625",
+"id": "business support administrator|bapco energies",
+"country": "Bahrain",
+"sources": [
+"Employer careers (ATS)",
+"LinkedIn"
+],
+"roles": [
+"back office",
+"accounts payable",
+"administration officer",
+"office manager",
+"secretary",
+"receptionist"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/business-support-administrator-at-bapco-energies-4501778145",
+"Employer careers (ATS)": "https://iadygs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100625"
+},
+"families": [
+"Banking & finance ops",
+"Accounting & finance",
+"HR & admin"
 ]
 },
 {
@@ -19975,7 +19948,6 @@
 "government relations",
 "business development",
 "sales manager",
-"marketing",
 "logistics"
 ],
 "links": {
@@ -19985,7 +19957,6 @@
 "Relationship & client mgmt",
 "HR & admin",
 "Sales & business dev",
-"Marketing & media",
 "Logistics & supply chain"
 ]
 },
@@ -20147,7 +20118,6 @@
 "roles": [
 "business development",
 "sales manager",
-"marketing",
 "digital marketing",
 "social media"
 ],
@@ -20668,27 +20638,6 @@
 ]
 },
 {
-"title": "Aircraft Mechanic - Cabin Workshops (Carpet, Seat & Trim)",
-"company": "Qatar Airways",
-"location": "Doha Metropolitan Area",
-"posted": "2026-12-13",
-"url": "https://qa.linkedin.com/jobs/view/aircraft-mechanic-cabin-workshops-carpet-seat-trim-at-qatar-airways-4500925010",
-"id": "aircraft mechanic cabin workshops carpet seat trim|qatar airways|qatar",
-"country": "Qatar",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"Any job"
-],
-"links": {
-"LinkedIn": "https://qa.linkedin.com/jobs/view/aircraft-mechanic-cabin-workshops-carpet-seat-trim-at-qatar-airways-4500925010"
-},
-"families": [
-"Other"
-]
-},
-{
 "title": "Premier Wealth Relationship Manager",
 "company": "HSBC",
 "location": "Doha, Doha, Qatar",
@@ -21010,15 +20959,13 @@
 "LinkedIn"
 ],
 "roles": [
-"compliance",
-"legal"
+"compliance"
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/sanctions-senior-specialist-at-national-bank-of-oman-4500909553"
 },
 "families": [
-"Compliance, risk & audit",
-"Legal"
+"Compliance, risk & audit"
 ]
 },
 {
@@ -21034,16 +20981,14 @@
 ],
 "roles": [
 "compliance",
-"IT",
-"legal"
+"IT"
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/techno-functional-specialist-at-national-bank-of-oman-4500915263"
 },
 "families": [
 "Compliance, risk & audit",
-"IT & software",
-"Legal"
+"IT & software"
 ]
 },
 {
@@ -21092,27 +21037,6 @@
 "families": [
 "Sales & business dev",
 "Hospitality & F&B"
-]
-},
-{
-"title": "Sales And Marketing Specialist",
-"company": "Prime HUB",
-"location": "Masqaţ, Oman",
-"posted": "2026-12-13",
-"url": "https://om.linkedin.com/jobs/view/sales-and-marketing-specialist-at-prime-hub-4499586120",
-"id": "sales and marketing specialist|prime hub|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"marketing"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/sales-and-marketing-specialist-at-prime-hub-4499586120"
-},
-"families": [
-"Marketing & media"
 ]
 },
 {
@@ -21263,27 +21187,6 @@
 ]
 },
 {
-"title": "Business Support Administrator",
-"company": "Bapco Energies",
-"location": "Awali, Bahrain",
-"posted": "2026-12-13",
-"url": "https://iadygs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100625",
-"id": "business support administrator|bapco energies",
-"country": "Bahrain",
-"sources": [
-"Employer careers (ATS)"
-],
-"roles": [
-"Any job"
-],
-"links": {
-"Employer careers (ATS)": "https://iadygs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100625"
-},
-"families": [
-"Other"
-]
-},
-{
 "title": "Assistant - Inventory Scanning",
 "company": "Apparel Group",
 "location": "Bahrain",
@@ -21395,7 +21298,6 @@
 "financial analyst",
 "data analyst",
 "sales manager",
-"marketing",
 "hotel",
 "restaurant"
 ],
@@ -21406,7 +21308,6 @@
 "Accounting & finance",
 "IT & software",
 "Sales & business dev",
-"Marketing & media",
 "Hospitality & F&B"
 ]
 },
@@ -21429,6 +21330,31 @@
 },
 "families": [
 "Engineering & technical"
+]
+},
+{
+"title": "Sales Executive",
+"company": "Careem",
+"location": "Dubai, United Arab Emirates",
+"posted": "2026-12-12",
+"url": "https://boards.greenhouse.io/careem/jobs/8873980002?gh_jid=8873980002",
+"id": "sales executive|careem|united arab emirates",
+"country": "United Arab Emirates",
+"sources": [
+"Employer careers (ATS)",
+"LinkedIn"
+],
+"roles": [
+"sales executive",
+"sales manager",
+"sales"
+],
+"links": {
+"Employer careers (ATS)": "https://boards.greenhouse.io/careem/jobs/8873980002?gh_jid=8873980002",
+"LinkedIn": "https://ae.linkedin.com/jobs/view/sales-executive-at-careem-4476285743"
+},
+"families": [
+"Sales & business dev"
 ]
 },
 {
@@ -21643,6 +21569,27 @@
 },
 "families": [
 "Healthcare"
+]
+},
+{
+"title": "Sales Associate",
+"company": "Van Cleef & Arpels",
+"location": "Dubai, Dubai, United Arab Emirates",
+"posted": "2026-12-12",
+"url": "https://ae.linkedin.com/jobs/view/sales-associate-at-van-cleef-arpels-4464110003",
+"id": "sales associate|van cleef arpels|united arab emirates",
+"country": "United Arab Emirates",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"retail"
+],
+"links": {
+"LinkedIn": "https://ae.linkedin.com/jobs/view/sales-associate-at-van-cleef-arpels-4464110003"
+},
+"families": [
+"Retail"
 ]
 },
 {
@@ -21911,7 +21858,6 @@
 "LinkedIn"
 ],
 "roles": [
-"settlement",
 "reconciliation",
 "client onboarding",
 "account manager",
@@ -21999,7 +21945,7 @@
 "company": "Apparel Group",
 "location": "Bahrain",
 "posted": "2026-12-11",
-"url": "https://bh.linkedin.com/jobs/view/supervisor-at-apparel-group-4375688571",
+"url": "https://bh.linkedin.com/jobs/view/supervisor-at-apparel-group-4375689401",
 "id": "supervisor|apparel group",
 "country": "Bahrain",
 "sources": [
@@ -22010,7 +21956,7 @@
 "store manager"
 ],
 "links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/supervisor-at-apparel-group-4375688571"
+"LinkedIn": "https://bh.linkedin.com/jobs/view/supervisor-at-apparel-group-4375689401"
 },
 "families": [
 "Customer service",
@@ -22203,6 +22149,28 @@
 "links": {
 "LinkedIn": "https://sa.linkedin.com/jobs/view/call-center-representative-at-csmena-4499150399"
 },
+"families": [
+"Customer service"
+]
+},
+{
+"title": "Remote Customer Service Representative",
+"company": "PulseMediaNL",
+"location": "Mecca, Makkah, Saudi Arabia",
+"posted": "2026-12-11",
+"url": "https://sa.linkedin.com/jobs/view/remote-customer-service-representative-at-pulsemedianl-4501341449",
+"id": "remote customer service representative|pulsemedianl|saudi arabia",
+"country": "Saudi Arabia",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"customer service"
+],
+"links": {
+"LinkedIn": "https://sa.linkedin.com/jobs/view/remote-customer-service-representative-at-pulsemedianl-4501341449"
+},
+"remote": true,
 "families": [
 "Customer service"
 ]
@@ -22892,14 +22860,16 @@
 ],
 "roles": [
 "compliance",
-"accountant"
+"accountant",
+"legal"
 ],
 "links": {
 "LinkedIn": "https://kw.linkedin.com/jobs/view/ey-kuwait-tax-gcr-assistant-manager-at-ey-4474827239"
 },
 "families": [
 "Compliance, risk & audit",
-"Accounting & finance"
+"Accounting & finance",
+"Legal"
 ]
 },
 {
@@ -23108,7 +23078,6 @@
 ],
 "roles": [
 "customer service",
-"legal",
 "remote"
 ],
 "links": {
@@ -23116,7 +23085,6 @@
 },
 "families": [
 "Customer service",
-"Legal",
 "Other"
 ]
 },
@@ -23202,28 +23170,6 @@
 },
 "families": [
 "Project & management"
-]
-},
-{
-"title": "Remote Customer Service Representative",
-"company": "PulseMediaNL",
-"location": "Mecca, Makkah, Saudi Arabia",
-"posted": "2026-12-11",
-"url": "https://sa.linkedin.com/jobs/view/remote-customer-service-representative-at-pulsemedianl-4501341449",
-"id": "remote customer service representative|pulsemedianl|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/remote-customer-service-representative-at-pulsemedianl-4501341449"
-},
-"remote": true,
-"families": [
-"Other"
 ]
 },
 {
@@ -23425,6 +23371,7 @@
 "payments operations",
 "credit administration",
 "credit operations",
+"trade finance",
 "bank",
 "KYC",
 "AML",
@@ -23711,8 +23658,7 @@
 "account manager",
 "sales executive",
 "business development",
-"sales manager",
-"marketing"
+"sales manager"
 ],
 "links": {
 "LinkedIn": "https://bh.linkedin.com/jobs/view/business-development-manager-at-braxtone-group-4499722427"
@@ -23721,8 +23667,7 @@
 "Banking & finance ops",
 "Compliance, risk & audit",
 "Relationship & client mgmt",
-"Sales & business dev",
-"Marketing & media"
+"Sales & business dev"
 ]
 },
 {
@@ -23947,16 +23892,14 @@
 "relationship manager",
 "account manager",
 "sales executive",
-"business development",
-"marketing"
+"business development"
 ],
 "links": {
 "LinkedIn": "https://bh.linkedin.com/jobs/view/senior-business-development-executive-at-kfm-4500805386"
 },
 "families": [
 "Relationship & client mgmt",
-"Sales & business dev",
-"Marketing & media"
+"Sales & business dev"
 ]
 },
 {
@@ -25955,6 +25898,27 @@
 ]
 },
 {
+"title": "Manager Oversight & Training MET - Kuwait",
+"company": "NATS",
+"location": "Kuwait City Metropolitan Area",
+"posted": "2026-12-10",
+"url": "https://kw.linkedin.com/jobs/view/manager-oversight-training-met-kuwait-at-nats-4500676104",
+"id": "manager oversight training met kuwait|nats|kuwait",
+"country": "Kuwait",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"teacher"
+],
+"links": {
+"LinkedIn": "https://kw.linkedin.com/jobs/view/manager-oversight-training-met-kuwait-at-nats-4500676104"
+},
+"families": [
+"Education"
+]
+},
+{
 "title": "Project Manager - Remediation Projects",
 "company": "Worley",
 "location": "Ahmadi, Ahmadi, Kuwait",
@@ -26099,6 +26063,7 @@
 ],
 "roles": [
 "HR",
+"IT",
 "project manager"
 ],
 "links": {
@@ -26106,6 +26071,7 @@
 },
 "families": [
 "HR & admin",
+"IT & software",
 "Project & management"
 ]
 },
@@ -26128,6 +26094,27 @@
 },
 "families": [
 "IT & software"
+]
+},
+{
+"title": "Fixed Services Senior Specialist",
+"company": "Vodafone Oman",
+"location": "Masqaţ, Oman",
+"posted": "2026-12-10",
+"url": "https://om.linkedin.com/jobs/view/fixed-services-senior-specialist-at-vodafone-oman-4498379522",
+"id": "fixed services senior specialist|vodafone oman|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"marketing"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/fixed-services-senior-specialist-at-vodafone-oman-4498379522"
+},
+"families": [
+"Marketing & media"
 ]
 },
 {
@@ -26557,6 +26544,38 @@
 ]
 },
 {
+"title": "Sales Account Manager (Bahraini National)",
+"company": "International Turnkey Systems - ITS",
+"location": "Manama, Capital Governorate, Bahrain",
+"posted": "2026-12-09",
+"url": "https://bh.linkedin.com/jobs/view/sales-account-manager-bahraini-national-at-international-turnkey-systems-its-4497959295",
+"id": "sales account manager bahraini national|international turnkey systems its",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"trade finance",
+"KYC",
+"client onboarding",
+"financial crime",
+"relationship manager",
+"corporate banking",
+"account manager",
+"sales executive",
+"business development"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/sales-account-manager-bahraini-national-at-international-turnkey-systems-its-4497959295"
+},
+"families": [
+"Banking & finance ops",
+"Compliance, risk & audit",
+"Relationship & client mgmt",
+"Sales & business dev"
+]
+},
+{
 "title": "EY Bahrain - Transfer Pricing - Senior",
 "company": "EY",
 "location": "Manama, Capital Governorate, Bahrain",
@@ -26568,7 +26587,6 @@
 "LinkedIn"
 ],
 "roles": [
-"settlement",
 "treasury operations",
 "accountant",
 "finance officer",
@@ -26586,36 +26604,6 @@
 "IT & software",
 "Legal",
 "Project & management"
-]
-},
-{
-"title": "Sales Account Manager (Bahraini National)",
-"company": "International Turnkey Systems - ITS",
-"location": "Manama, Capital Governorate, Bahrain",
-"posted": "2026-12-09",
-"url": "https://bh.linkedin.com/jobs/view/sales-account-manager-bahraini-national-at-international-turnkey-systems-its-4497959295",
-"id": "sales account manager bahraini national|international turnkey systems its",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"KYC",
-"client onboarding",
-"financial crime",
-"relationship manager",
-"corporate banking",
-"account manager",
-"sales executive",
-"business development"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/sales-account-manager-bahraini-national-at-international-turnkey-systems-its-4497959295"
-},
-"families": [
-"Compliance, risk & audit",
-"Relationship & client mgmt",
-"Sales & business dev"
 ]
 },
 {
@@ -26645,29 +26633,6 @@
 "Sales & business dev",
 "Retail",
 "Project & management"
-]
-},
-{
-"title": "Door Attendant (Bahraini National)",
-"company": "Hilton",
-"location": "Bahrain",
-"posted": "2026-12-09",
-"url": "https://bh.linkedin.com/jobs/view/door-attendant-bahraini-national-at-hilton-4483558330",
-"id": "door attendant bahraini national|hilton",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"receptionist",
-"driver"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/door-attendant-bahraini-national-at-hilton-4483558330"
-},
-"families": [
-"HR & admin",
-"Logistics & supply chain"
 ]
 },
 {
@@ -26773,18 +26738,17 @@
 "company": "Apparel Group",
 "location": "Bahrain",
 "posted": "2026-12-09",
-"url": "https://bh.linkedin.com/jobs/view/visual-merchandiser-at-apparel-group-4445950173",
+"url": "https://bh.linkedin.com/jobs/view/visual-merchandiser-at-apparel-group-4375697084",
 "id": "visual merchandiser|apparel group",
 "country": "Bahrain",
 "sources": [
 "LinkedIn"
 ],
 "roles": [
-"marketing",
 "graphic designer"
 ],
 "links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/visual-merchandiser-at-apparel-group-4445950173"
+"LinkedIn": "https://bh.linkedin.com/jobs/view/visual-merchandiser-at-apparel-group-4375697084"
 },
 "families": [
 "Marketing & media"
@@ -26876,6 +26840,27 @@
 ],
 "links": {
 "LinkedIn": "https://bh.linkedin.com/jobs/view/stock-coordinator-at-apparel-group-4375689392"
+},
+"families": [
+"Logistics & supply chain"
+]
+},
+{
+"title": "Door Attendant (Bahraini National)",
+"company": "Hilton",
+"location": "Bahrain",
+"posted": "2026-12-09",
+"url": "https://bh.linkedin.com/jobs/view/door-attendant-bahraini-national-at-hilton-4483558330",
+"id": "door attendant bahraini national|hilton",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"driver"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/door-attendant-bahraini-national-at-hilton-4483558330"
 },
 "families": [
 "Logistics & supply chain"
@@ -27004,8 +26989,7 @@
 ],
 "roles": [
 "Any job",
-"engineer",
-"remote"
+"engineer"
 ],
 "links": {
 "LinkedIn": "https://sa.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-at-cohere-4418862485"
@@ -27503,6 +27487,27 @@
 ]
 },
 {
+"title": "1st Line Support Engineer",
+"company": "Postremo IT",
+"location": "Dubai, United Arab Emirates",
+"posted": "2026-12-09",
+"url": "https://ae.linkedin.com/jobs/view/1st-line-support-engineer-at-postremo-it-4500278812",
+"id": "1st line support engineer|postremo it|united arab emirates",
+"country": "United Arab Emirates",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"IT"
+],
+"links": {
+"LinkedIn": "https://ae.linkedin.com/jobs/view/1st-line-support-engineer-at-postremo-it-4500278812"
+},
+"families": [
+"IT & software"
+]
+},
+{
 "title": "Senior Transmission Engineer",
 "company": "Arup",
 "location": "Dubai, Dubai, United Arab Emirates",
@@ -27560,27 +27565,6 @@
 ],
 "links": {
 "LinkedIn": "https://ae.linkedin.com/jobs/view/automotive-sales-executive-tagalog-speaker-at-omoda-jaecoo-uae-4499359550"
-},
-"families": [
-"Sales & business dev"
-]
-},
-{
-"title": "Sales (Freshers Welcome)",
-"company": "vXglobal.co",
-"location": "Sharjah, Sharjah Emirate, United Arab Emirates",
-"posted": "2026-12-09",
-"url": "https://ae.linkedin.com/jobs/view/sales-freshers-welcome-at-vxglobal-co-4497934854",
-"id": "sales freshers welcome|vxglobal co|united arab emirates",
-"country": "United Arab Emirates",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"sales"
-],
-"links": {
-"LinkedIn": "https://ae.linkedin.com/jobs/view/sales-freshers-welcome-at-vxglobal-co-4497934854"
 },
 "families": [
 "Sales & business dev"
@@ -28206,6 +28190,27 @@
 ]
 },
 {
+"title": "MYP English Teacher",
+"company": "Etqan Global Academy",
+"location": "Doha, Doha, Qatar",
+"posted": "2026-12-09",
+"url": "https://qa.linkedin.com/jobs/view/myp-english-teacher-at-etqan-global-academy-4483639026",
+"id": "myp english teacher|etqan global academy|qatar",
+"country": "Qatar",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"teacher"
+],
+"links": {
+"LinkedIn": "https://qa.linkedin.com/jobs/view/myp-english-teacher-at-etqan-global-academy-4483639026"
+},
+"families": [
+"Education"
+]
+},
+{
 "title": "Project Manager (M2)",
 "company": "Mace",
 "location": "Doha, Qatar",
@@ -28820,6 +28825,27 @@
 ]
 },
 {
+"title": "Senior Member of Technical Staff, Systems dToF Engineer",
+"company": "Lumotive",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-09",
+"url": "https://om.linkedin.com/jobs/view/senior-member-of-technical-staff-systems-dtof-engineer-at-lumotive-4500442575",
+"id": "senior member of technical staff systems dtof engineer|lumotive|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/senior-member-of-technical-staff-systems-dtof-engineer-at-lumotive-4500442575"
+},
+"families": [
+"Engineering & technical"
+]
+},
+{
 "title": "Sales Manager - Groups & Events",
 "company": "Mandarin Oriental",
 "location": "Muscat, Masqaţ, Oman",
@@ -28967,69 +28993,6 @@
 ]
 },
 {
-"title": "Senior Associate – Investment Funds Lawyer",
-"company": "Antal International",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-09",
-"url": "https://om.linkedin.com/jobs/view/senior-associate-%E2%80%93-investment-funds-lawyer-at-antal-international-4497975563",
-"id": "senior associate investment funds lawyer|antal international|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"legal"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/senior-associate-%E2%80%93-investment-funds-lawyer-at-antal-international-4497975563"
-},
-"families": [
-"Legal"
-]
-},
-{
-"title": "Legal Intern (Paid)",
-"company": "Decree",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-09",
-"url": "https://om.linkedin.com/jobs/view/legal-intern-paid-at-decree-4497966689",
-"id": "legal intern paid|decree|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"legal"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/legal-intern-paid-at-decree-4497966689"
-},
-"families": [
-"Legal"
-]
-},
-{
-"title": "Customer Retention Specialist",
-"company": "MoveSmart Rentals",
-"location": "Makkah Region",
-"posted": "2026-12-09",
-"url": "https://sa.linkedin.com/jobs/view/customer-retention-specialist-at-movesmart-rentals-4491714874",
-"id": "customer retention specialist|movesmart rentals|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/customer-retention-specialist-at-movesmart-rentals-4491714874"
-},
-"families": [
-"Other"
-]
-},
-{
 "title": "Associate Director",
 "company": "Standard Chartered",
 "location": "Dubai, AE",
@@ -29109,6 +29072,7 @@
 "back office",
 "accounts payable",
 "administration officer",
+"hotel",
 "restaurant",
 "retail",
 "logistics",
@@ -29177,7 +29141,6 @@
 "HR operations",
 "HR officer",
 "recruiter",
-"office manager",
 "store manager"
 ],
 "links": {
@@ -29202,7 +29165,6 @@
 ],
 "roles": [
 "back office",
-"settlement",
 "credit administration",
 "credit operations",
 "accountant",
@@ -29385,7 +29347,6 @@
 "account manager",
 "sales executive",
 "business development",
-"marketing",
 "hotel"
 ],
 "links": {
@@ -29394,7 +29355,6 @@
 "families": [
 "Relationship & client mgmt",
 "Sales & business dev",
-"Marketing & media",
 "Hospitality & F&B"
 ]
 },
@@ -29413,6 +29373,7 @@
 "receptionist",
 "customer service",
 "call centre",
+"restaurant",
 "front office",
 "retail",
 "cashier"
@@ -30405,27 +30366,6 @@
 ]
 },
 {
-"title": "Retail Sales Assistant (Women's clothing)",
-"company": "Lichi",
-"location": "Dubai, Dubai, United Arab Emirates",
-"posted": "2026-12-08",
-"url": "https://ae.linkedin.com/jobs/view/retail-sales-assistant-women-s-clothing-at-lichi-4499869462",
-"id": "retail sales assistant women s clothing|lichi|united arab emirates",
-"country": "United Arab Emirates",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"retail"
-],
-"links": {
-"LinkedIn": "https://ae.linkedin.com/jobs/view/retail-sales-assistant-women-s-clothing-at-lichi-4499869462"
-},
-"families": [
-"Retail"
-]
-},
-{
 "title": "Warehouse & Logistics Manager",
 "company": "Wasael Property Management",
 "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
@@ -30462,6 +30402,27 @@
 ],
 "links": {
 "LinkedIn": "https://ae.linkedin.com/jobs/view/biology-teacher-immediate-start-at-adnoc-schools-%E2%80%93-education-company-inside-adnoc-oil-and-gas-group-4498680437"
+},
+"families": [
+"Education"
+]
+},
+{
+"title": "Biology Teacher - August 2027",
+"company": "ADNOC Schools – (Education Company inside ADNOC Oil and Gas Group)",
+"location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+"posted": "2026-12-08",
+"url": "https://ae.linkedin.com/jobs/view/biology-teacher-august-2027-at-adnoc-schools-%E2%80%93-education-company-inside-adnoc-oil-and-gas-group-4497426099",
+"id": "biology teacher august 2027|adnoc schools education company inside adnoc oil and gas group|united arab emirates",
+"country": "United Arab Emirates",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"teacher"
+],
+"links": {
+"LinkedIn": "https://ae.linkedin.com/jobs/view/biology-teacher-august-2027-at-adnoc-schools-%E2%80%93-education-company-inside-adnoc-oil-and-gas-group-4497426099"
 },
 "families": [
 "Education"
@@ -30901,13 +30862,15 @@
 "LinkedIn"
 ],
 "roles": [
-"Any job"
+"Any job",
+"engineer"
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/preservation-engineer-at-larsen-toubro-4500004284"
 },
 "families": [
-"Other"
+"Other",
+"Engineering & technical"
 ]
 },
 {
@@ -31074,7 +31037,7 @@
 "company": "Larsen & Toubro",
 "location": "Sohar, Al Batinah North Governorate, Oman",
 "posted": "2026-12-08",
-"url": "https://om.linkedin.com/jobs/view/hse-engineer-at-larsen-toubro-4491571751",
+"url": "https://om.linkedin.com/jobs/view/hse-engineer-at-larsen-toubro-4491583292",
 "id": "hse engineer|larsen toubro|oman",
 "country": "Oman",
 "sources": [
@@ -31084,7 +31047,7 @@
 "compliance"
 ],
 "links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/hse-engineer-at-larsen-toubro-4491571751"
+"LinkedIn": "https://om.linkedin.com/jobs/view/hse-engineer-at-larsen-toubro-4491583292"
 },
 "families": [
 "Compliance, risk & audit"
@@ -31095,7 +31058,7 @@
 "company": "Larsen & Toubro",
 "location": "Sohar, Al Batinah North Governorate, Oman",
 "posted": "2026-12-08",
-"url": "https://om.linkedin.com/jobs/view/hse-manager-at-larsen-toubro-4491567938",
+"url": "https://om.linkedin.com/jobs/view/hse-manager-at-larsen-toubro-4491576556",
 "id": "hse manager|larsen toubro|oman",
 "country": "Oman",
 "sources": [
@@ -31105,28 +31068,7 @@
 "compliance"
 ],
 "links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/hse-manager-at-larsen-toubro-4491567938"
-},
-"families": [
-"Compliance, risk & audit"
-]
-},
-{
-"title": "Health Safety Environment Supervisor",
-"company": "Right Advisors Private Limited",
-"location": "Masqaţ, Oman",
-"posted": "2026-12-08",
-"url": "https://om.linkedin.com/jobs/view/health-safety-environment-supervisor-at-right-advisors-private-limited-4499818084",
-"id": "health safety environment supervisor|right advisors private limited|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"compliance"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/health-safety-environment-supervisor-at-right-advisors-private-limited-4499818084"
+"LinkedIn": "https://om.linkedin.com/jobs/view/hse-manager-at-larsen-toubro-4491576556"
 },
 "families": [
 "Compliance, risk & audit"
@@ -31172,6 +31114,48 @@
 },
 "families": [
 "HR & admin"
+]
+},
+{
+"title": "DESIGN ENGINEER",
+"company": "Larsen & Toubro",
+"location": "Sohar, Al Batinah North Governorate, Oman",
+"posted": "2026-12-08",
+"url": "https://om.linkedin.com/jobs/view/design-engineer-at-larsen-toubro-4499892791",
+"id": "design engineer|larsen toubro|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/design-engineer-at-larsen-toubro-4499892791"
+},
+"families": [
+"Engineering & technical"
+]
+},
+{
+"title": "Drilling Solution Engineer",
+"company": "NOV",
+"location": "Oman",
+"posted": "2026-12-08",
+"url": "https://om.linkedin.com/jobs/view/drilling-solution-engineer-at-nov-4465220858",
+"id": "drilling solution engineer|nov|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/drilling-solution-engineer-at-nov-4465220858"
+},
+"families": [
+"Engineering & technical"
 ]
 },
 {
@@ -31298,27 +31282,6 @@
 },
 "families": [
 "Education"
-]
-},
-{
-"title": "Subcontract Assistant",
-"company": "Larsen & Toubro",
-"location": "Sohar, Al Batinah North Governorate, Oman",
-"posted": "2026-12-08",
-"url": "https://om.linkedin.com/jobs/view/subcontract-assistant-at-larsen-toubro-4491577656",
-"id": "subcontract assistant|larsen toubro|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"legal"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/subcontract-assistant-at-larsen-toubro-4491577656"
-},
-"families": [
-"Legal"
 ]
 },
 {
@@ -31584,6 +31547,7 @@
 "banking operations",
 "credit administration",
 "credit operations",
+"trade finance",
 "bank",
 "KYC",
 "internal control",
@@ -31682,9 +31646,9 @@
 "operations officer",
 "operations analyst",
 "back office",
-"settlement",
 "reconciliation",
 "credit operations",
+"trade finance",
 "accountant",
 "finance officer",
 "administration officer",
@@ -31729,40 +31693,6 @@
 "Banking & finance ops",
 "IT & software",
 "Logistics & supply chain"
-]
-},
-{
-"title": "Customer Service",
-"company": "Linde",
-"location": "Riffa, Southern Governorate, Bahrain",
-"posted": "2026-12-07",
-"url": "https://bh.linkedin.com/jobs/view/customer-service-at-linde-4498414095",
-"id": "customer service|linde",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"settlement",
-"administration officer",
-"secretary",
-"receptionist",
-"customer service",
-"call centre",
-"medical",
-"front office",
-"cashier"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/customer-service-at-linde-4498414095"
-},
-"families": [
-"Banking & finance ops",
-"HR & admin",
-"Customer service",
-"Healthcare",
-"Hospitality & F&B",
-"Retail"
 ]
 },
 {
@@ -31821,6 +31751,38 @@
 "Sales & business dev",
 "Retail",
 "Project & management"
+]
+},
+{
+"title": "Customer Service",
+"company": "Linde",
+"location": "Riffa, Southern Governorate, Bahrain",
+"posted": "2026-12-07",
+"url": "https://bh.linkedin.com/jobs/view/customer-service-at-linde-4498414095",
+"id": "customer service|linde",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"administration officer",
+"secretary",
+"receptionist",
+"customer service",
+"call centre",
+"medical",
+"front office",
+"cashier"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/customer-service-at-linde-4498414095"
+},
+"families": [
+"HR & admin",
+"Customer service",
+"Healthcare",
+"Hospitality & F&B",
+"Retail"
 ]
 },
 {
@@ -32398,6 +32360,27 @@
 },
 "families": [
 "Accounting & finance"
+]
+},
+{
+"title": "Human Resources Manager",
+"company": "AiFi Technologies LLC",
+"location": "Abu Dhabi Emirate, United Arab Emirates",
+"posted": "2026-12-07",
+"url": "https://ae.linkedin.com/jobs/view/human-resources-manager-at-aifi-technologies-llc-4499238180",
+"id": "human resources manager|aifi technologies llc|united arab emirates",
+"country": "United Arab Emirates",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"HR"
+],
+"links": {
+"LinkedIn": "https://ae.linkedin.com/jobs/view/human-resources-manager-at-aifi-technologies-llc-4499238180"
+},
+"families": [
+"HR & admin"
 ]
 },
 {
@@ -33428,7 +33411,6 @@
 "banking operations",
 "back office",
 "payments operations",
-"settlement",
 "reconciliation",
 "credit administration",
 "credit operations",
@@ -33521,6 +33503,7 @@
 "roles": [
 "operations officer",
 "operations analyst",
+"trade finance",
 "client onboarding",
 "relationship manager",
 "administration officer",
@@ -33644,29 +33627,6 @@
 ]
 },
 {
-"title": "Sales Executive - Traditional Trade",
-"company": "NASS Group & Corporation",
-"location": "Ma'ameer, Capital Governorate, Bahrain",
-"posted": "2026-12-06",
-"url": "https://bh.linkedin.com/jobs/view/sales-executive-traditional-trade-at-nass-group-corporation-4498950964",
-"id": "sales executive traditional trade|nass group corporation",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"settlement",
-"marketing"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/sales-executive-traditional-trade-at-nass-group-corporation-4498950964"
-},
-"families": [
-"Banking & finance ops",
-"Marketing & media"
-]
-},
-{
 "title": "Sales Executive - HORECA",
 "company": "NASS Group & Corporation",
 "location": "Ma'ameer, Capital Governorate, Bahrain",
@@ -33765,7 +33725,6 @@
 "account manager",
 "business development",
 "sales manager",
-"marketing",
 "digital marketing",
 "social media",
 "medical",
@@ -33806,6 +33765,29 @@
 "Engineering & technical",
 "Retail",
 "Logistics & supply chain"
+]
+},
+{
+"title": "Trainee Lab Technician",
+"company": "Bapco Energies",
+"location": "Awali, Southern Governorate, Bahrain",
+"posted": "2026-12-06",
+"url": "https://iadygs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100634",
+"id": "trainee lab technician|bapco energies",
+"country": "Bahrain",
+"sources": [
+"Employer careers (ATS)",
+"LinkedIn"
+],
+"roles": [
+"technician"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/trainee-lab-technician-at-bapco-energies-4498958826",
+"Employer careers (ATS)": "https://iadygs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100634"
+},
+"families": [
+"Engineering & technical"
 ]
 },
 {
@@ -34013,6 +33995,27 @@
 ],
 "links": {
 "LinkedIn": "https://ae.linkedin.com/jobs/view/registered-nurse-operating-room-technologist-at-ami-healthcare-4498007770"
+},
+"families": [
+"Healthcare"
+]
+},
+{
+"title": "Registered Nurse",
+"company": "Apparel Group",
+"location": "United Arab Emirates",
+"posted": "2026-12-06",
+"url": "https://ae.linkedin.com/jobs/view/registered-nurse-at-apparel-group-4474703736",
+"id": "registered nurse|apparel group|united arab emirates",
+"country": "United Arab Emirates",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"nurse"
+],
+"links": {
+"LinkedIn": "https://ae.linkedin.com/jobs/view/registered-nurse-at-apparel-group-4474703736"
 },
 "families": [
 "Healthcare"
@@ -34700,28 +34703,6 @@
 ]
 },
 {
-"title": "OIC Java Consultant (Remote)",
-"company": "Assystem Radicon",
-"location": "Riyadh, Riyadh, Saudi Arabia",
-"posted": "2026-12-06",
-"url": "https://sa.linkedin.com/jobs/view/oic-java-consultant-remote-at-assystem-radicon-4497785429",
-"id": "oic java consultant remote|assystem radicon|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/oic-java-consultant-remote-at-assystem-radicon-4497785429"
-},
-"remote": true,
-"families": [
-"Other"
-]
-},
-{
 "title": "Oracle HR Functional Consultant",
 "company": "TP",
 "location": "Qatar",
@@ -34743,27 +34724,6 @@
 ]
 },
 {
-"title": "Trainee Lab Technician",
-"company": "Bapco Energies",
-"location": "Awali, Bahrain",
-"posted": "2026-12-06",
-"url": "https://iadygs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100634",
-"id": "trainee lab technician|bapco energies",
-"country": "Bahrain",
-"sources": [
-"Employer careers (ATS)"
-],
-"roles": [
-"Any job"
-],
-"links": {
-"Employer careers (ATS)": "https://iadygs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100634"
-},
-"families": [
-"Other"
-]
-},
-{
 "title": "ZAIN2596 - Associate Fullstack Software Engineer",
 "company": "Zain Bahrain",
 "location": "Manama, Capital Governorate, Bahrain",
@@ -34775,7 +34735,6 @@
 "LinkedIn"
 ],
 "roles": [
-"settlement",
 "bank",
 "software engineer",
 "data analyst"
@@ -35315,16 +35274,14 @@
 "LinkedIn"
 ],
 "roles": [
-"compliance",
-"legal"
+"compliance"
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/general-counsel-remote-at-canonical-4491078353"
 },
 "remote": true,
 "families": [
-"Compliance, risk & audit",
-"Legal"
+"Compliance, risk & audit"
 ]
 },
 {
@@ -35456,27 +35413,6 @@
 ],
 "links": {
 "Workable": "https://jobs.workable.com/view/rH312SURRbshyyCn9gU8dS/assistant-director-of-i.t-in-manama-at-rotana-hotels"
-},
-"families": [
-"Banking & finance ops"
-]
-},
-{
-"title": "Farsi Linguist CAT II",
-"company": "Valiant Integrated Services",
-"location": "Manama, Capital Governorate, Bahrain",
-"posted": "2026-12-04",
-"url": "https://bh.linkedin.com/jobs/view/farsi-linguist-cat-ii-at-valiant-integrated-services-4380717742",
-"id": "farsi linguist cat ii|valiant integrated services",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"settlement"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/farsi-linguist-cat-ii-at-valiant-integrated-services-4380717742"
 },
 "families": [
 "Banking & finance ops"
@@ -35665,7 +35601,6 @@
 "LinkedIn"
 ],
 "roles": [
-"marketing",
 "digital marketing",
 "graphic designer",
 "social media",
@@ -36183,36 +36118,13 @@
 "LinkedIn"
 ],
 "roles": [
-"compliance",
-"legal"
+"compliance"
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/manager-kyc-onboarding-at-first-abu-dhabi-bank-fab-4495788200"
 },
 "families": [
-"Compliance, risk & audit",
-"Legal"
-]
-},
-{
-"title": "Area Sales Manager- Muscat, Oman",
-"company": "Siemens",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-04",
-"url": "https://om.linkedin.com/jobs/view/area-sales-manager-muscat-oman-at-siemens-4481102447",
-"id": "area sales manager muscat oman|siemens|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"relationship manager"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/area-sales-manager-muscat-oman-at-siemens-4481102447"
-},
-"families": [
-"Relationship & client mgmt"
+"Compliance, risk & audit"
 ]
 },
 {
@@ -36259,27 +36171,6 @@
 },
 "families": [
 "Retail"
-]
-},
-{
-"title": "Digital Marketing & Content Specialist",
-"company": "MoveSmart Rentals",
-"location": "Makkah Region",
-"posted": "2026-12-04",
-"url": "https://sa.linkedin.com/jobs/view/digital-marketing-content-specialist-at-movesmart-rentals-4490585283",
-"id": "digital marketing content specialist|movesmart rentals|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/digital-marketing-content-specialist-at-movesmart-rentals-4490585283"
-},
-"families": [
-"Other"
 ]
 },
 {
@@ -36383,7 +36274,6 @@
 "account manager",
 "administration officer",
 "data analyst",
-"marketing",
 "customer service",
 "call centre",
 "medical"
@@ -36397,7 +36287,6 @@
 "Relationship & client mgmt",
 "HR & admin",
 "IT & software",
-"Marketing & media",
 "Customer service",
 "Healthcare"
 ]
@@ -36416,7 +36305,6 @@
 "roles": [
 "operations analyst",
 "back office",
-"settlement",
 "reconciliation",
 "accountant",
 "finance officer",
@@ -36448,7 +36336,7 @@
 "roles": [
 "operations analyst",
 "back office",
-"administration officer",
+"trade finance",
 "logistics",
 "procurement",
 "supply chain"
@@ -36458,7 +36346,6 @@
 },
 "families": [
 "Banking & finance ops",
-"HR & admin",
 "Logistics & supply chain"
 ]
 },
@@ -36476,6 +36363,7 @@
 ],
 "roles": [
 "payments operations",
+"trade finance",
 "relationship manager",
 "account manager",
 "government relations",
@@ -36495,34 +36383,6 @@
 "HR & admin",
 "Sales & business dev",
 "Logistics & supply chain"
-]
-},
-{
-"title": "Project Engineer",
-"company": "Hitachi Energy",
-"location": "Manama, Capital Governorate, Bahrain",
-"posted": "2026-12-03",
-"url": "https://bh.linkedin.com/jobs/view/project-engineer-at-hitachi-energy-4464345959",
-"id": "project engineer|hitachi energy",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"settlement",
-"mechanical engineer",
-"electrical engineer",
-"civil engineer",
-"project engineer",
-"project manager"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/project-engineer-at-hitachi-energy-4464345959"
-},
-"families": [
-"Banking & finance ops",
-"Engineering & technical",
-"Project & management"
 ]
 },
 {
@@ -36571,7 +36431,6 @@
 "HR operations",
 "HR officer",
 "recruiter",
-"marketing",
 "digital marketing",
 "graphic designer",
 "social media"
@@ -36669,15 +36528,13 @@
 ],
 "roles": [
 "software engineer",
-"IT support",
-"technician"
+"IT support"
 ],
 "links": {
 "LinkedIn": "https://bh.linkedin.com/jobs/view/unix-specialist-at-tata-consultancy-services-4497115932"
 },
 "families": [
-"IT & software",
-"Engineering & technical"
+"IT & software"
 ]
 },
 {
@@ -36727,6 +36584,32 @@
 },
 "families": [
 "Engineering & technical"
+]
+},
+{
+"title": "Project Engineer",
+"company": "Hitachi Energy",
+"location": "Manama, Capital Governorate, Bahrain",
+"posted": "2026-12-03",
+"url": "https://bh.linkedin.com/jobs/view/project-engineer-at-hitachi-energy-4464345959",
+"id": "project engineer|hitachi energy",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"mechanical engineer",
+"electrical engineer",
+"civil engineer",
+"project engineer",
+"project manager"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/project-engineer-at-hitachi-energy-4464345959"
+},
+"families": [
+"Engineering & technical",
+"Project & management"
 ]
 },
 {
@@ -37885,27 +37768,6 @@
 ]
 },
 {
-"title": "Sales Associate",
-"company": "Apparel Group",
-"location": "Kuwait",
-"posted": "2026-12-03",
-"url": "https://kw.linkedin.com/jobs/view/sales-associate-at-apparel-group-4498114736",
-"id": "sales associate|apparel group|kuwait",
-"country": "Kuwait",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"retail"
-],
-"links": {
-"LinkedIn": "https://kw.linkedin.com/jobs/view/sales-associate-at-apparel-group-4498114736"
-},
-"families": [
-"Retail"
-]
-},
-{
 "title": "Assistant Store Manager",
 "company": "Landmark Group",
 "location": "Salmiya, Hawalli, Kuwait",
@@ -38019,6 +37881,29 @@
 ]
 },
 {
+"title": "Engineer, Software – LiDAR Applications",
+"company": "Lumotive",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-03",
+"url": "https://om.linkedin.com/jobs/view/engineer-software-%E2%80%93-lidar-applications-at-lumotive-4497883119",
+"id": "engineer software lidar applications|lumotive|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"Any job",
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/engineer-software-%E2%80%93-lidar-applications-at-lumotive-4497883119"
+},
+"families": [
+"Other",
+"Engineering & technical"
+]
+},
+{
 "title": "Operations Manager",
 "company": "Confidentiel",
 "location": "Muscat, Masqaţ, Oman",
@@ -38079,6 +37964,27 @@
 },
 "families": [
 "HR & admin"
+]
+},
+{
+"title": "Hydraulic / Coastal Engineer",
+"company": "WSP in the Middle East",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-03",
+"url": "https://om.linkedin.com/jobs/view/hydraulic-coastal-engineer-at-wsp-in-the-middle-east-4495464981",
+"id": "hydraulic coastal engineer|wsp in the middle east|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/hydraulic-coastal-engineer-at-wsp-in-the-middle-east-4495464981"
+},
+"families": [
+"Engineering & technical"
 ]
 },
 {
@@ -38265,7 +38171,6 @@
 "banking operations",
 "back office",
 "payments operations",
-"settlement",
 "reconciliation",
 "credit administration",
 "credit operations",
@@ -38331,10 +38236,10 @@
 "roles": [
 "banking operations",
 "payments operations",
-"settlement",
 "reconciliation",
 "credit administration",
 "credit operations",
+"trade finance",
 "treasury operations",
 "financial crime",
 "internal control",
@@ -38623,7 +38528,6 @@
 "data analyst",
 "sales executive",
 "business development",
-"marketing",
 "digital marketing",
 "retail",
 "procurement",
@@ -38844,7 +38748,6 @@
 "account manager",
 "business development",
 "sales manager",
-"marketing",
 "digital marketing",
 "social media",
 "hotel"
@@ -38921,7 +38824,6 @@
 "government relations",
 "business development",
 "sales manager",
-"marketing",
 "store manager",
 "logistics",
 "procurement",
@@ -38933,7 +38835,6 @@
 "families": [
 "HR & admin",
 "Sales & business dev",
-"Marketing & media",
 "Retail",
 "Logistics & supply chain"
 ]
@@ -38953,7 +38854,6 @@
 "government relations",
 "software engineer",
 "cyber security",
-"marketing",
 "digital marketing",
 "social media",
 "project manager"
@@ -38981,7 +38881,6 @@
 ],
 "roles": [
 "government relations",
-"marketing",
 "digital marketing",
 "social media"
 ],
@@ -39508,36 +39407,12 @@
 "LinkedIn"
 ],
 "roles": [
-"marketing",
 "digital marketing",
 "graphic designer",
 "social media"
 ],
 "links": {
 "LinkedIn": "https://bh.linkedin.com/jobs/view/digital-solution-marketing-specialist-at-yokogawa-4497639246"
-},
-"families": [
-"Marketing & media"
-]
-},
-{
-"title": "Senior Product Marketing Manager",
-"company": "Canonical",
-"location": "Manama, Capital Governorate, Bahrain",
-"posted": "2026-12-02",
-"url": "https://bh.linkedin.com/jobs/view/senior-product-marketing-manager-at-canonical-4489633443",
-"id": "senior product marketing manager|canonical",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"marketing",
-"digital marketing",
-"social media"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/senior-product-marketing-manager-at-canonical-4489633443"
 },
 "families": [
 "Marketing & media"
@@ -39555,7 +39430,6 @@
 "LinkedIn"
 ],
 "roles": [
-"marketing",
 "digital marketing",
 "social media"
 ],
@@ -39567,26 +39441,25 @@
 ]
 },
 {
-"title": "VISUAL COMMERCIAL",
-"company": "Azadea Group",
-"location": "Muharraq Governorate, Bahrain",
+"title": "Senior Product Marketing Manager",
+"company": "Canonical",
+"location": "Manama, Capital Governorate, Bahrain",
 "posted": "2026-12-02",
-"url": "https://bh.linkedin.com/jobs/view/visual-commercial-at-azadea-group-4495197437",
-"id": "visual commercial|azadea group",
+"url": "https://bh.linkedin.com/jobs/view/senior-product-marketing-manager-at-canonical-4489633443",
+"id": "senior product marketing manager|canonical",
 "country": "Bahrain",
 "sources": [
 "LinkedIn"
 ],
 "roles": [
-"marketing",
-"retail"
+"digital marketing",
+"social media"
 ],
 "links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/visual-commercial-at-azadea-group-4495197437"
+"LinkedIn": "https://bh.linkedin.com/jobs/view/senior-product-marketing-manager-at-canonical-4489633443"
 },
 "families": [
-"Marketing & media",
-"Retail"
+"Marketing & media"
 ]
 },
 {
@@ -39694,6 +39567,27 @@
 },
 "families": [
 "Hospitality & F&B"
+]
+},
+{
+"title": "VISUAL COMMERCIAL",
+"company": "Azadea Group",
+"location": "Muharraq Governorate, Bahrain",
+"posted": "2026-12-02",
+"url": "https://bh.linkedin.com/jobs/view/visual-commercial-at-azadea-group-4495197437",
+"id": "visual commercial|azadea group",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"retail"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/visual-commercial-at-azadea-group-4495197437"
+},
+"families": [
+"Retail"
 ]
 },
 {
@@ -41225,6 +41119,27 @@
 ]
 },
 {
+"title": "Engineers",
+"company": "Jarrah General Contracting Co.",
+"location": "Farwaniya, Kuwait",
+"posted": "2026-12-02",
+"url": "https://kw.linkedin.com/jobs/view/engineers-at-jarrah-general-contracting-co-4496953693",
+"id": "engineers|jarrah general contracting co|kuwait",
+"country": "Kuwait",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"project manager"
+],
+"links": {
+"LinkedIn": "https://kw.linkedin.com/jobs/view/engineers-at-jarrah-general-contracting-co-4496953693"
+},
+"families": [
+"Project & management"
+]
+},
+{
 "title": "Community Engineer (multiple roles and seniority levels)",
 "company": "Canonical",
 "location": "Muscat, Masqaţ, Oman",
@@ -41257,13 +41172,15 @@
 "LinkedIn"
 ],
 "roles": [
-"Any job"
+"Any job",
+"engineer"
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/senior-site-reliability-engineer-at-canonical-4487877055"
 },
 "families": [
-"Other"
+"Other",
+"Engineering & technical"
 ]
 },
 {
@@ -41303,6 +41220,27 @@
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/assistant-outlet-manager-signature-greek-restaurant-jumeirah-muscat-bay-at-jumeirah-4489946569"
+},
+"families": [
+"Banking & finance ops"
+]
+},
+{
+"title": "Senior Sales Operations Analyst",
+"company": "Canonical",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-02",
+"url": "https://om.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489639272",
+"id": "senior sales operations analyst|canonical|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"operations"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489639272"
 },
 "families": [
 "Banking & finance ops"
@@ -41477,6 +41415,50 @@
 ]
 },
 {
+"title": "Material Corrosion & Integrity Engineer",
+"company": "Muscat Engineering Consultancy LLC",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-02",
+"url": "https://om.linkedin.com/jobs/view/material-corrosion-integrity-engineer-at-muscat-engineering-consultancy-llc-4497281883",
+"id": "material corrosion integrity engineer|muscat engineering consultancy llc|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/material-corrosion-integrity-engineer-at-muscat-engineering-consultancy-llc-4497281883"
+},
+"families": [
+"Engineering & technical"
+]
+},
+{
+"title": "Senior Security Operations Engineer",
+"company": "Canonical",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-02",
+"url": "https://om.linkedin.com/jobs/view/senior-security-operations-engineer-at-canonical-4487866480",
+"id": "senior security operations engineer|canonical|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer",
+"remote"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/senior-security-operations-engineer-at-canonical-4487866480"
+},
+"families": [
+"Engineering & technical",
+"Other"
+]
+},
+{
 "title": "Sales Manager - Omani Only",
 "company": "Courtyard by Marriott",
 "location": "Nizwa, Oman",
@@ -41581,69 +41563,6 @@
 },
 "families": [
 "Logistics & supply chain"
-]
-},
-{
-"title": "Senior Juju Software Engineer (Go)",
-"company": "Canonical",
-"location": "Riyadh, Riyadh, Saudi Arabia",
-"posted": "2026-12-02",
-"url": "https://sa.linkedin.com/jobs/view/senior-juju-software-engineer-go-at-canonical-4489650135",
-"id": "senior juju software engineer go|canonical|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/senior-juju-software-engineer-go-at-canonical-4489650135"
-},
-"families": [
-"Other"
-]
-},
-{
-"title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
-"company": "Canonical",
-"location": "Riyadh, Riyadh, Saudi Arabia",
-"posted": "2026-12-02",
-"url": "https://sa.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487859646",
-"id": "linux software engineer ubuntu for next gen silicon multiple roles and seniority levels|canonical|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487859646"
-},
-"families": [
-"Other"
-]
-},
-{
-"title": "Senior Network Intelligence Analyst",
-"company": "Recorded Future",
-"location": "Saudi Arabia",
-"posted": "2026-12-02",
-"url": "https://sa.linkedin.com/jobs/view/senior-network-intelligence-analyst-at-recorded-future-4488633049",
-"id": "senior network intelligence analyst|recorded future|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/senior-network-intelligence-analyst-at-recorded-future-4488633049"
-},
-"families": [
-"Other"
 ]
 },
 {
@@ -41836,27 +41755,6 @@
 ]
 },
 {
-"title": "Senior Security Operations Engineer",
-"company": "Canonical",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-02",
-"url": "https://om.linkedin.com/jobs/view/senior-security-operations-engineer-at-canonical-4487866480",
-"id": "senior security operations engineer|canonical|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/senior-security-operations-engineer-at-canonical-4487866480"
-},
-"families": [
-"Other"
-]
-},
-{
 "title": "Commis Chef (Pastry)",
 "company": "Calo",
 "location": "Dubai, United Arab Emirates",
@@ -41936,6 +41834,7 @@
 "reconciliation",
 "credit administration",
 "credit operations",
+"trade finance",
 "treasury operations",
 "financial crime",
 "internal control",
@@ -41976,10 +41875,10 @@
 "roles": [
 "banking operations",
 "payments operations",
-"settlement",
 "reconciliation",
 "credit administration",
 "credit operations",
+"trade finance",
 "treasury operations",
 "compliance",
 "financial crime",
@@ -42113,7 +42012,6 @@
 ],
 "roles": [
 "back office",
-"settlement",
 "reconciliation",
 "administration officer",
 "secretary",
@@ -42128,93 +42026,6 @@
 "Banking & finance ops",
 "HR & admin",
 "Logistics & supply chain"
-]
-},
-{
-"title": "Counter Sales Associate",
-"company": "Azadea Group",
-"location": "Muharraq Governorate, Bahrain",
-"posted": "2026-12-01",
-"url": "https://bh.linkedin.com/jobs/view/counter-sales-associate-at-azadea-group-4494826951",
-"id": "counter sales associate|azadea group",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"settlement",
-"receptionist",
-"customer service",
-"call centre",
-"front office",
-"retail",
-"cashier"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/counter-sales-associate-at-azadea-group-4494826951"
-},
-"families": [
-"Banking & finance ops",
-"HR & admin",
-"Customer service",
-"Hospitality & F&B",
-"Retail"
-]
-},
-{
-"title": "Call Center Agent (Bahrain)",
-"company": "Air Arabia",
-"location": "Manama, Capital Governorate, Bahrain",
-"posted": "2026-12-01",
-"url": "https://bh.linkedin.com/jobs/view/call-center-agent-bahrain-at-air-arabia-4496601715",
-"id": "call center agent bahrain|air arabia",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"settlement",
-"receptionist",
-"customer service",
-"call centre",
-"front office",
-"cashier"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/call-center-agent-bahrain-at-air-arabia-4496601715"
-},
-"families": [
-"Banking & finance ops",
-"HR & admin",
-"Customer service",
-"Hospitality & F&B",
-"Retail"
-]
-},
-{
-"title": "Mechanical Technician III",
-"company": "Enerflex Ltd.",
-"location": "Southern Governorate, Bahrain",
-"posted": "2026-12-01",
-"url": "https://bh.linkedin.com/jobs/view/mechanical-technician-iii-at-enerflex-ltd-4487476436",
-"id": "mechanical technician iii|enerflex ltd",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"settlement",
-"mechanical engineer",
-"electrical engineer",
-"project engineer",
-"technician"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/mechanical-technician-iii-at-enerflex-ltd-4487476436"
-},
-"families": [
-"Banking & finance ops",
-"Engineering & technical"
 ]
 },
 {
@@ -42423,7 +42234,6 @@
 "roles": [
 "government relations",
 "cyber security",
-"marketing",
 "digital marketing"
 ],
 "links": {
@@ -42448,16 +42258,14 @@
 ],
 "roles": [
 "government relations",
-"sales manager",
-"marketing"
+"sales manager"
 ],
 "links": {
 "LinkedIn": "https://bh.linkedin.com/jobs/view/alliances-channels-leader-at-canonical-4487454289"
 },
 "families": [
 "HR & admin",
-"Sales & business dev",
-"Marketing & media"
+"Sales & business dev"
 ]
 },
 {
@@ -42494,16 +42302,14 @@
 ],
 "roles": [
 "government relations",
-"cyber security",
-"marketing"
+"cyber security"
 ],
 "links": {
 "LinkedIn": "https://bh.linkedin.com/jobs/view/silicon-alliances-ecosystem-development-manager-at-canonical-4489135200"
 },
 "families": [
 "HR & admin",
-"IT & software",
-"Marketing & media"
+"IT & software"
 ]
 },
 {
@@ -42561,6 +42367,63 @@
 "Customer service",
 "Healthcare",
 "Hospitality & F&B"
+]
+},
+{
+"title": "Call Center Agent (Bahrain)",
+"company": "Air Arabia",
+"location": "Manama, Capital Governorate, Bahrain",
+"posted": "2026-12-01",
+"url": "https://bh.linkedin.com/jobs/view/call-center-agent-bahrain-at-air-arabia-4496601715",
+"id": "call center agent bahrain|air arabia",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"receptionist",
+"customer service",
+"call centre",
+"front office",
+"cashier"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/call-center-agent-bahrain-at-air-arabia-4496601715"
+},
+"families": [
+"HR & admin",
+"Customer service",
+"Hospitality & F&B",
+"Retail"
+]
+},
+{
+"title": "Counter Sales Associate",
+"company": "Azadea Group",
+"location": "Muharraq Governorate, Bahrain",
+"posted": "2026-12-01",
+"url": "https://bh.linkedin.com/jobs/view/counter-sales-associate-at-azadea-group-4494826951",
+"id": "counter sales associate|azadea group",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"receptionist",
+"customer service",
+"call centre",
+"front office",
+"retail",
+"cashier"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/counter-sales-associate-at-azadea-group-4494826951"
+},
+"families": [
+"HR & admin",
+"Customer service",
+"Hospitality & F&B",
+"Retail"
 ]
 },
 {
@@ -42650,6 +42513,30 @@
 "families": [
 "IT & software",
 "Education"
+]
+},
+{
+"title": "Mechanical Technician III",
+"company": "Enerflex Ltd.",
+"location": "Southern Governorate, Bahrain",
+"posted": "2026-12-01",
+"url": "https://bh.linkedin.com/jobs/view/mechanical-technician-iii-at-enerflex-ltd-4487476436",
+"id": "mechanical technician iii|enerflex ltd",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"mechanical engineer",
+"electrical engineer",
+"project engineer",
+"technician"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/mechanical-technician-iii-at-enerflex-ltd-4487476436"
+},
+"families": [
+"Engineering & technical"
 ]
 },
 {
@@ -42750,7 +42637,6 @@
 "LinkedIn"
 ],
 "roles": [
-"marketing",
 "digital marketing",
 "graphic designer",
 "social media",
@@ -42776,7 +42662,6 @@
 "LinkedIn"
 ],
 "roles": [
-"marketing",
 "graphic designer",
 "retail"
 ],
@@ -42888,8 +42773,7 @@
 "LinkedIn"
 ],
 "roles": [
-"Any job",
-"remote"
+"Any job"
 ],
 "links": {
 "LinkedIn": "https://sa.linkedin.com/jobs/view/senior-full-stack-engineer-at-cme-4496290143"
@@ -44389,6 +44273,31 @@
 ]
 },
 {
+"title": "Customer Facing Project Management Expert",
+"company": "SAP",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-12-01",
+"url": "https://om.linkedin.com/jobs/view/customer-facing-project-management-expert-at-sap-4494872657",
+"id": "customer facing project management expert|sap|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"IT",
+"project manager",
+"remote"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/customer-facing-project-management-expert-at-sap-4494872657"
+},
+"families": [
+"IT & software",
+"Project & management",
+"Other"
+]
+},
+{
 "title": "Partner Sales Manager - IHV Alliances",
 "company": "Canonical",
 "location": "Muscat, Masqaţ, Oman",
@@ -44491,29 +44400,6 @@
 },
 "families": [
 "Hospitality & F&B"
-]
-},
-{
-"title": "Customer Facing Project Management Expert",
-"company": "SAP",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-12-01",
-"url": "https://om.linkedin.com/jobs/view/customer-facing-project-management-expert-at-sap-4494872657",
-"id": "customer facing project management expert|sap|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"project manager",
-"remote"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/customer-facing-project-management-expert-at-sap-4494872657"
-},
-"families": [
-"Project & management",
-"Other"
 ]
 },
 {
@@ -44672,7 +44558,6 @@
 ],
 "roles": [
 "operations officer",
-"settlement",
 "logistics",
 "supply chain",
 "warehouse",
@@ -44731,7 +44616,6 @@
 ],
 "roles": [
 "payments operations",
-"settlement",
 "reconciliation",
 "treasury operations",
 "retail",
@@ -44746,37 +44630,33 @@
 ]
 },
 {
-"title": "Reservations Agent (Arabic Speaking)",
-"company": "Raffles Hotels & Resorts",
+"title": "Business Development Manager – AFR",
+"company": "DHL Global Forwarding",
 "location": "Manama, Capital Governorate, Bahrain",
 "posted": "2026-11-30",
-"url": "https://bh.linkedin.com/jobs/view/reservations-agent-arabic-speaking-at-raffles-hotels-resorts-4488837086",
-"id": "reservations agent arabic speaking|raffles hotels resorts",
+"url": "https://bh.linkedin.com/jobs/view/business-development-manager-%E2%80%93-afr-at-dhl-global-forwarding-4496350587",
+"id": "business development manager afr|dhl global forwarding",
 "country": "Bahrain",
 "sources": [
 "LinkedIn"
 ],
 "roles": [
-"settlement",
-"administration officer",
-"secretary",
-"receptionist",
+"trade finance",
+"relationship manager",
+"account manager",
 "sales executive",
-"customer service",
-"call centre",
-"front office",
-"cashier"
+"business development",
+"sales manager",
+"logistics"
 ],
 "links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/reservations-agent-arabic-speaking-at-raffles-hotels-resorts-4488837086"
+"LinkedIn": "https://bh.linkedin.com/jobs/view/business-development-manager-%E2%80%93-afr-at-dhl-global-forwarding-4496350587"
 },
 "families": [
 "Banking & finance ops",
-"HR & admin",
+"Relationship & client mgmt",
 "Sales & business dev",
-"Customer service",
-"Hospitality & F&B",
-"Retail"
+"Logistics & supply chain"
 ]
 },
 {
@@ -44831,36 +44711,6 @@
 "families": [
 "Compliance, risk & audit",
 "Accounting & finance"
-]
-},
-{
-"title": "Business Development Manager – AFR",
-"company": "DHL Global Forwarding",
-"location": "Manama, Capital Governorate, Bahrain",
-"posted": "2026-11-30",
-"url": "https://bh.linkedin.com/jobs/view/business-development-manager-%E2%80%93-afr-at-dhl-global-forwarding-4496350587",
-"id": "business development manager afr|dhl global forwarding",
-"country": "Bahrain",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"relationship manager",
-"account manager",
-"sales executive",
-"business development",
-"sales manager",
-"marketing",
-"logistics"
-],
-"links": {
-"LinkedIn": "https://bh.linkedin.com/jobs/view/business-development-manager-%E2%80%93-afr-at-dhl-global-forwarding-4496350587"
-},
-"families": [
-"Relationship & client mgmt",
-"Sales & business dev",
-"Marketing & media",
-"Logistics & supply chain"
 ]
 },
 {
@@ -44919,6 +44769,38 @@
 "families": [
 "HR & admin",
 "Healthcare"
+]
+},
+{
+"title": "Reservations Agent (Arabic Speaking)",
+"company": "Raffles Hotels & Resorts",
+"location": "Manama, Capital Governorate, Bahrain",
+"posted": "2026-11-30",
+"url": "https://bh.linkedin.com/jobs/view/reservations-agent-arabic-speaking-at-raffles-hotels-resorts-4488837086",
+"id": "reservations agent arabic speaking|raffles hotels resorts",
+"country": "Bahrain",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"administration officer",
+"secretary",
+"receptionist",
+"sales executive",
+"customer service",
+"call centre",
+"front office",
+"cashier"
+],
+"links": {
+"LinkedIn": "https://bh.linkedin.com/jobs/view/reservations-agent-arabic-speaking-at-raffles-hotels-resorts-4488837086"
+},
+"families": [
+"HR & admin",
+"Sales & business dev",
+"Customer service",
+"Hospitality & F&B",
+"Retail"
 ]
 },
 {
@@ -45038,7 +44920,6 @@
 ],
 "roles": [
 "sales manager",
-"marketing",
 "digital marketing",
 "graphic designer",
 "social media"
@@ -46142,16 +46023,14 @@
 ],
 "roles": [
 "Any job",
-"compliance",
-"legal"
+"compliance"
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/vat-manager-at-kpmg-middle-east-4494524101"
 },
 "families": [
 "Other",
-"Compliance, risk & audit",
-"Legal"
+"Compliance, risk & audit"
 ]
 },
 {
@@ -46421,16 +46300,14 @@
 "roles": [
 "relationship manager",
 "account manager",
-"business development",
-"marketing"
+"business development"
 ],
 "links": {
 "LinkedIn": "https://bh.linkedin.com/jobs/view/sales-executive-at-nass-group-corporation-4496059932"
 },
 "families": [
 "Relationship & client mgmt",
-"Sales & business dev",
-"Marketing & media"
+"Sales & business dev"
 ]
 },
 {
@@ -46451,7 +46328,6 @@
 "secretary",
 "receptionist",
 "sales executive",
-"marketing",
 "hotel"
 ],
 "links": {
@@ -46461,7 +46337,6 @@
 "Relationship & client mgmt",
 "HR & admin",
 "Sales & business dev",
-"Marketing & media",
 "Hospitality & F&B"
 ]
 },
@@ -47219,14 +47094,16 @@
 ],
 "roles": [
 "HR",
-"IT"
+"IT",
+"engineer"
 ],
 "links": {
 "LinkedIn": "https://om.linkedin.com/jobs/view/%D8%B4%D8%B1%D9%8A%D9%83-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-at-otalents-4495615606"
 },
 "families": [
 "HR & admin",
-"IT & software"
+"IT & software",
+"Engineering & technical"
 ]
 },
 {
@@ -47248,6 +47125,27 @@
 },
 "families": [
 "HR & admin"
+]
+},
+{
+"title": "Senior Pipeline Engineer",
+"company": "Galfar Engineering & Contracting SAOG",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-11-29",
+"url": "https://om.linkedin.com/jobs/view/senior-pipeline-engineer-at-galfar-engineering-contracting-saog-4494267975",
+"id": "senior pipeline engineer|galfar engineering contracting saog|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/senior-pipeline-engineer-at-galfar-engineering-contracting-saog-4494267975"
+},
+"families": [
+"Engineering & technical"
 ]
 },
 {
@@ -47313,48 +47211,6 @@
 },
 "families": [
 "Customer service"
-]
-},
-{
-"title": "Senior AI Engineer - Professional Services - KSA",
-"company": "DataRobot",
-"location": "Saudi Arabia",
-"posted": "2026-11-29",
-"url": "https://sa.linkedin.com/jobs/view/senior-ai-engineer-professional-services-ksa-at-datarobot-4441834978",
-"id": "senior ai engineer professional services ksa|datarobot|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/senior-ai-engineer-professional-services-ksa-at-datarobot-4441834978"
-},
-"families": [
-"Other"
-]
-},
-{
-"title": "Finance Planning & Analysis (FP&A) Specialist",
-"company": "Ektis",
-"location": "Riyadh, Riyadh, Saudi Arabia",
-"posted": "2026-11-29",
-"url": "https://sa.linkedin.com/jobs/view/%E2%80%8B%E2%80%8Bfinance-planning-analysis-fp-a-specialist-at-ektis-4496082260",
-"id": "finance planning analysis fp a specialist|ektis|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/%E2%80%8B%E2%80%8Bfinance-planning-analysis-fp-a-specialist-at-ektis-4496082260"
-},
-"families": [
-"Other"
 ]
 },
 {
@@ -48211,7 +48067,6 @@
 "account manager",
 "sales executive",
 "business development",
-"marketing",
 "call centre",
 "retail"
 ],
@@ -48222,7 +48077,6 @@
 "Compliance, risk & audit",
 "Relationship & client mgmt",
 "Sales & business dev",
-"Marketing & media",
 "Customer service",
 "Retail"
 ]
@@ -48289,7 +48143,6 @@
 "LinkedIn"
 ],
 "roles": [
-"marketing",
 "digital marketing",
 "graphic designer",
 "social media"
@@ -49299,7 +49152,7 @@
 "LinkedIn"
 ],
 "roles": [
-"settlement",
+"trade finance",
 "compliance",
 "risk",
 "government relations",
@@ -50067,7 +49920,6 @@
 "LinkedIn"
 ],
 "roles": [
-"settlement",
 "IT support",
 "network engineer",
 "electrical engineer",
@@ -50077,7 +49929,6 @@
 "LinkedIn": "https://bh.linkedin.com/jobs/view/jr-fo-splicing-technician-at-vinci-energies-4494440035"
 },
 "families": [
-"Banking & finance ops",
 "IT & software",
 "Engineering & technical"
 ]
@@ -50679,6 +50530,7 @@
 "reconciliation",
 "credit administration",
 "credit operations",
+"trade finance",
 "treasury operations",
 "bank",
 "KYC",
@@ -50725,8 +50577,8 @@
 "roles": [
 "banking operations",
 "payments operations",
-"settlement",
 "credit operations",
+"trade finance",
 "treasury operations",
 "bank",
 "KYC",
@@ -51326,27 +51178,6 @@
 ]
 },
 {
-"title": "Accounts Receivable Officer",
-"company": "ACS Doha International School",
-"location": "Doha, Qatar",
-"posted": "2026-11-23",
-"url": "https://qa.linkedin.com/jobs/view/accounts-receivable-officer-at-acs-doha-international-school-4492007998",
-"id": "accounts receivable officer|acs doha international school|qatar",
-"country": "Qatar",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"accountant"
-],
-"links": {
-"LinkedIn": "https://qa.linkedin.com/jobs/view/accounts-receivable-officer-at-acs-doha-international-school-4492007998"
-},
-"families": [
-"Accounting & finance"
-]
-},
-{
 "title": "Head IT Applications",
 "company": "Ministry of Public Health - Qatar",
 "location": "Doha, Qatar",
@@ -51714,6 +51545,27 @@
 ]
 },
 {
+"title": "Service Engineer - Excavator (Hydraulic & Electrical)",
+"company": "SANY Group",
+"location": "Masqaţ, Oman",
+"posted": "2026-11-23",
+"url": "https://om.linkedin.com/jobs/view/service-engineer-excavator-hydraulic-electrical-at-sany-group-4493710796",
+"id": "service engineer excavator hydraulic electrical|sany group|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/service-engineer-excavator-hydraulic-electrical-at-sany-group-4493710796"
+},
+"families": [
+"Engineering & technical"
+]
+},
+{
 "title": "Expression of Interest Teaching Opportunities - Oman August 2027",
 "company": "GEMS Education",
 "location": "Oman",
@@ -51732,27 +51584,6 @@
 },
 "families": [
 "Education"
-]
-},
-{
-"title": "Senior Finance Associate",
-"company": "NAPHORA GAMES GROUP",
-"location": "Saudi Arabia",
-"posted": "2026-11-23",
-"url": "https://sa.linkedin.com/jobs/view/senior-finance-associate-at-naphora-games-group-4503958830",
-"id": "senior finance associate|naphora games group|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/senior-finance-associate-at-naphora-games-group-4503958830"
-},
-"families": [
-"Other"
 ]
 },
 {
@@ -51859,8 +51690,8 @@
 "LinkedIn"
 ],
 "roles": [
-"settlement",
 "reconciliation",
+"trade finance",
 "treasury operations",
 "compliance",
 "internal control",
@@ -52169,7 +52000,7 @@
 "company": "UCC Holding",
 "location": "Lusail, Qatar",
 "posted": "2026-11-22",
-"url": "https://qa.linkedin.com/jobs/view/senior-financial-analyst-reporting-at-ucc-holding-4493319701",
+"url": "https://qa.linkedin.com/jobs/view/senior-financial-analyst-reporting-at-ucc-holding-4493323415",
 "id": "senior financial analyst reporting|ucc holding|qatar",
 "country": "Qatar",
 "sources": [
@@ -52179,7 +52010,7 @@
 "accountant"
 ],
 "links": {
-"LinkedIn": "https://qa.linkedin.com/jobs/view/senior-financial-analyst-reporting-at-ucc-holding-4493319701"
+"LinkedIn": "https://qa.linkedin.com/jobs/view/senior-financial-analyst-reporting-at-ucc-holding-4493323415"
 },
 "families": [
 "Accounting & finance"
@@ -52482,27 +52313,6 @@
 ]
 },
 {
-"title": "Senior Backend Engineer",
-"company": "NAPHORA GAMES GROUP",
-"location": "Saudi Arabia",
-"posted": "2026-11-22",
-"url": "https://sa.linkedin.com/jobs/view/senior-backend-engineer-at-naphora-games-group-4503476323",
-"id": "senior backend engineer|naphora games group|saudi arabia",
-"country": "Saudi Arabia",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"remote"
-],
-"links": {
-"LinkedIn": "https://sa.linkedin.com/jobs/view/senior-backend-engineer-at-naphora-games-group-4503476323"
-},
-"families": [
-"Other"
-]
-},
-{
 "title": "Chief Executive Officer — IRx Workforce Operations",
 "company": "digital.enterprises",
 "location": "Doha, Qatar",
@@ -52678,7 +52488,6 @@
 "LinkedIn"
 ],
 "roles": [
-"marketing",
 "digital marketing",
 "graphic designer",
 "social media",
@@ -52885,6 +52694,27 @@
 },
 "families": [
 "Compliance, risk & audit"
+]
+},
+{
+"title": "Senior Manager - Residential Marketing",
+"company": "Red Sea Global",
+"location": "Riyadh, Riyadh, Saudi Arabia",
+"posted": "2026-11-20",
+"url": "https://sa.linkedin.com/jobs/view/senior-manager-residential-marketing-at-red-sea-global-4491923807",
+"id": "senior manager residential marketing|red sea global|saudi arabia",
+"country": "Saudi Arabia",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"marketing"
+],
+"links": {
+"LinkedIn": "https://sa.linkedin.com/jobs/view/senior-manager-residential-marketing-at-red-sea-global-4491923807"
+},
+"families": [
+"Marketing & media"
 ]
 },
 {
@@ -53205,6 +53035,27 @@
 },
 "families": [
 "Other"
+]
+},
+{
+"title": "Antenna Engineer",
+"company": "Movandi",
+"location": "Muscat, Masqaţ, Oman",
+"posted": "2026-11-20",
+"url": "https://om.linkedin.com/jobs/view/antenna-engineer-at-movandi-4492802880",
+"id": "antenna engineer|movandi|oman",
+"country": "Oman",
+"sources": [
+"LinkedIn"
+],
+"roles": [
+"engineer"
+],
+"links": {
+"LinkedIn": "https://om.linkedin.com/jobs/view/antenna-engineer-at-movandi-4492802880"
+},
+"families": [
+"Engineering & technical"
 ]
 },
 {
@@ -53556,48 +53407,6 @@
 ]
 },
 {
-"title": "Relationship Manager",
-"company": "ADIB - Abu Dhabi Islamic Bank",
-"location": "Sharjah, Sharjah Emirate, United Arab Emirates",
-"posted": "2026-11-19",
-"url": "https://ae.linkedin.com/jobs/view/relationship-manager-at-adib-abu-dhabi-islamic-bank-4492286928",
-"id": "relationship manager|adib abu dhabi islamic bank|united arab emirates",
-"country": "United Arab Emirates",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"relationship manager"
-],
-"links": {
-"LinkedIn": "https://ae.linkedin.com/jobs/view/relationship-manager-at-adib-abu-dhabi-islamic-bank-4492286928"
-},
-"families": [
-"Relationship & client mgmt"
-]
-},
-{
-"title": "IT Engineer -Oracle MDM",
-"company": "Synechron",
-"location": "Abu Dhabi Emirate, United Arab Emirates",
-"posted": "2026-11-19",
-"url": "https://ae.linkedin.com/jobs/view/it-engineer-oracle-mdm-at-synechron-4491374620",
-"id": "it engineer oracle mdm|synechron|united arab emirates",
-"country": "United Arab Emirates",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"IT"
-],
-"links": {
-"LinkedIn": "https://ae.linkedin.com/jobs/view/it-engineer-oracle-mdm-at-synechron-4491374620"
-},
-"families": [
-"IT & software"
-]
-},
-{
 "title": "IT运维工程师(A63352)",
 "company": "Xiaomi Technology",
 "location": "Dubai, Dubai, United Arab Emirates",
@@ -53637,27 +53446,6 @@
 },
 "families": [
 "Marketing & media"
-]
-},
-{
-"title": "Biology Teacher",
-"company": "ADNOC Schools – (Education Company inside ADNOC Oil and Gas Group)",
-"location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-"posted": "2026-11-19",
-"url": "https://ae.linkedin.com/jobs/view/biology-teacher-at-adnoc-schools-%E2%80%93-education-company-inside-adnoc-oil-and-gas-group-4491380173",
-"id": "biology teacher|adnoc schools education company inside adnoc oil and gas group|united arab emirates",
-"country": "United Arab Emirates",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"teacher"
-],
-"links": {
-"LinkedIn": "https://ae.linkedin.com/jobs/view/biology-teacher-at-adnoc-schools-%E2%80%93-education-company-inside-adnoc-oil-and-gas-group-4491380173"
-},
-"families": [
-"Education"
 ]
 },
 {
@@ -53789,29 +53577,6 @@
 ]
 },
 {
-"title": "Manager, FC Compliance – Kuwait",
-"company": "First Abu Dhabi Bank (FAB)",
-"location": "Sharq, Al Asimah, Kuwait",
-"posted": "2026-11-19",
-"url": "https://kw.linkedin.com/jobs/view/manager-fc-compliance-%E2%80%93-kuwait-at-first-abu-dhabi-bank-fab-4491383109",
-"id": "manager fc compliance kuwait|first abu dhabi bank fab|kuwait",
-"country": "Kuwait",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"compliance",
-"legal"
-],
-"links": {
-"LinkedIn": "https://kw.linkedin.com/jobs/view/manager-fc-compliance-%E2%80%93-kuwait-at-first-abu-dhabi-bank-fab-4491383109"
-},
-"families": [
-"Compliance, risk & audit",
-"Legal"
-]
-},
-{
 "title": "Head Chef / Local - Sultanate of Oman",
 "company": "Wyndham Hotels & Resorts EMEA",
 "location": "Muscat, Masqaţ, Oman",
@@ -53830,31 +53595,6 @@
 },
 "families": [
 "Other"
-]
-},
-{
-"title": "Graphic Designer",
-"company": "IHG Hotels & Resorts",
-"location": "Muscat, Masqaţ, Oman",
-"posted": "2026-11-19",
-"url": "https://om.linkedin.com/jobs/view/graphic-designer-at-ihg-hotels-resorts-4491649071",
-"id": "graphic designer|ihg hotels resorts|oman",
-"country": "Oman",
-"sources": [
-"LinkedIn"
-],
-"roles": [
-"Any job",
-"marketing",
-"hotel"
-],
-"links": {
-"LinkedIn": "https://om.linkedin.com/jobs/view/graphic-designer-at-ihg-hotels-resorts-4491649071"
-},
-"families": [
-"Other",
-"Marketing & media",
-"Hospitality & F&B"
 ]
 },
 {
@@ -55281,27 +55021,6 @@
 ],
 "links": {
 "Employer careers (ATS)": "https://careers.calo.app/jobs/8538827-product-developer"
-},
-"families": [
-"Other"
-]
-},
-{
-"title": "Midwife",
-"company": "Bapco Energies",
-"location": "Awali, Bahrain",
-"posted": "2026-10-12",
-"url": "https://iadygs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100594",
-"id": "midwife|bapco energies",
-"country": "Bahrain",
-"sources": [
-"Employer careers (ATS)"
-],
-"roles": [
-"Any job"
-],
-"links": {
-"Employer careers (ATS)": "https://iadygs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100594"
 },
 "families": [
 "Other"
