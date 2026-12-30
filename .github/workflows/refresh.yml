@@ -1,7 +1,7 @@
 name: Refresh live jobs
 on:
   schedule:
-    - cron: "17 * * * *"     # every hour at :17 (a run takes ~17 min; the concurrency group below stops overlaps)
+    - cron: "17 * * * *"     # backup only: restarts the hourly chain if no refresh chain is active
   workflow_dispatch: {}
   push:                     # also run when the scraper or this workflow is changed
     branches: [main]
@@ -10,12 +10,205 @@ on:
       - .github/workflows/refresh.yml
 permissions:
   contents: write
-concurrency:
-  group: refresh
-  cancel-in-progress: false
 jobs:
-  refresh:
+  # The scheduled cron is only a backup. Check before entering the refresh queue
+  # so a redundant scheduled run cannot replace a pending push or manual refresh.
+  backup:
+    if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      start: ${{ steps.check.outputs.start }}
+    steps:
+      - name: Check for an active refresh chain
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHAIN_MODE: backup
+        shell: python
+        run: |
+          import os, sys, json, time, urllib.request, urllib.error
+          from datetime import datetime, timezone, timedelta
+
+          BASE = os.environ.get("GITHUB_API_URL", "https://api.github.com") + "/repos/" + os.environ["GITHUB_REPOSITORY"]
+          RUN_ID = int(os.environ["GITHUB_RUN_ID"])
+          WORKFLOW = "/actions/workflows/refresh.yml"
+
+          def notice(msg):
+              print("::notice::" + msg, flush=True)
+
+          def request(method, path, body=None):
+              req = urllib.request.Request(
+                  BASE + path, method=method,
+                  data=json.dumps(body).encode() if body is not None else None,
+                  headers={
+                      "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                      "Accept": "application/vnd.github+json",
+                      "X-GitHub-Api-Version": "2022-11-28",
+                      "User-Agent": "jobhub-refresh-chain",
+                  })
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  data = r.read()
+                  return json.loads(data) if data else None
+
+          def get(path):
+              for attempt in range(5):
+                  try:
+                      return request("GET", path)
+                  except urllib.error.HTTPError as e:
+                      if e.code not in (408, 429, 500, 502, 503, 504) or attempt == 4:
+                          raise
+                  except (urllib.error.URLError, TimeoutError, OSError):
+                      if attempt == 4:
+                          raise
+                  time.sleep(5 * (attempt + 1))
+
+          def recent_runs():
+              result = []
+              for page in range(1, 6):
+                  batch = get(WORKFLOW + f"/runs?branch=main&per_page=100&page={page}")["workflow_runs"]
+                  result.extend(batch)
+                  if len(batch) < 100:
+                      break
+                  # Only recent history is needed; active jobs cannot last for days.
+                  oldest = min(parse(r["created_at"]) for r in batch)
+                  if time.time() - oldest > 24 * 3600 and any(r["id"] == RUN_ID for r in result):
+                      break
+              return result
+
+          def parse(s):
+              return datetime.fromisoformat(s.replace("Z", "+00:00")).timestamp()
+
+          def bahrain(ts):
+              return datetime.fromtimestamp(ts, timezone(timedelta(hours=3))).strftime("%Y-%m-%d %H:%M:%S Bahrain time")
+
+          def jobs_of(run):
+              data = get(f"/actions/runs/{run['id']}/jobs?filter=latest&per_page=100")["jobs"]
+              return {j["name"]: j for j in data}
+
+          def step_done(job, name):
+              return bool(job and any(s.get("name") == name and s.get("conclusion") == "success" for s in (job.get("steps") or [])))
+
+          def active_participant(run, undecided_schedule):
+              # Refresh the snapshot because the run may have changed since listing.
+              run = get(f"/actions/runs/{run['id']}")
+              if run["status"] == "completed":
+                  return False
+              jobs = jobs_of(run)
+              refresh = jobs.get("refresh")
+              chain = jobs.get("chain")
+              if run["event"] == "schedule":
+                  backup = jobs.get("backup")
+                  if step_done(backup, "Skip backup refresh"):
+                      return False
+                  if not step_done(backup, "Restart refresh chain"):
+                      if backup and backup.get("status") == "completed":
+                          return False
+                      return undecided_schedule
+              if refresh and refresh.get("conclusion") in ("cancelled", "skipped"):
+                  return bool(chain and chain.get("status") != "completed")
+              return True
+
+          def current():
+              return get(f"/actions/runs/{RUN_ID}")
+
+          def backup():
+              me = current()
+              existing = None
+              for other in sorted(recent_runs(), key=lambda r: r["run_number"], reverse=True):
+                  if other["id"] == RUN_ID or other["status"] == "completed":
+                      continue
+                  older = other["run_number"] < me["run_number"]
+                  # If two backup schedules overlap, the older one takes precedence.
+                  if not older and other["event"] == "schedule":
+                      continue
+                  if active_participant(other, undecided_schedule=older):
+                      existing = other
+                      break
+              start = existing is None
+              with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                  f.write("start=" + ("true" if start else "false") + "\n")
+              if start:
+                  notice("No active refresh chain found; the backup schedule will restart it.")
+              else:
+                  notice(f"Skipping backup schedule; run {existing['id']} is still active.")
+
+          def successor(me):
+              for other in sorted(recent_runs(), key=lambda r: r["run_number"], reverse=True):
+                  if other["run_number"] <= me["run_number"]:
+                      continue
+                  other = get(f"/actions/runs/{other['id']}")
+                  if other["status"] == "completed":
+                      chain = jobs_of(other).get("chain")
+                      # A newer run that completed its own handoff owns the continuation.
+                      if chain and chain.get("conclusion") == "success":
+                          return other
+                      continue
+                  if active_participant(other, undecided_schedule=False):
+                      return other
+              return None
+
+          def chain():
+              began = time.time()
+              me = current()
+              refresh = jobs_of(me).get("refresh") or {}
+              started_text = refresh.get("started_at") or me.get("run_started_at") or me["created_at"]
+              started = parse(started_text)
+              target = started + 3600
+              wake = min(max(target, began + 60), began + 3660)
+              notice(f"Refresh started at {bahrain(started)}; next refresh due at {bahrain(wake)}.")
+
+              # Keep waiting until the deadline so this run remains a fallback if that newer run is cancelled.
+              while True:
+                  remaining = wake - time.time()
+                  if remaining <= 0:
+                      break
+                  time.sleep(min(remaining, 300))
+
+              for attempt in range(4):
+                  other = successor(me)
+                  if other:
+                      notice(f"Not dispatching; newer run {other['id']} ({other['event']}) continues the chain.")
+                      return
+                  try:
+                      response = request("POST", WORKFLOW + "/dispatches", {"ref": "main"})
+                      notice(f"Dispatched the next hourly refresh at {bahrain(time.time())}.")
+                      return
+                  except urllib.error.HTTPError as e:
+                      detail = e.read().decode(errors="replace")[:300]
+                      print(f"Dispatch attempt {attempt + 1} failed: HTTP {e.code}: {detail}", flush=True)
+                      if e.code in (401, 403, 404, 422):
+                          raise
+                  except (urllib.error.URLError, TimeoutError, OSError) as e:
+                      print(f"Dispatch attempt {attempt + 1} failed: {type(e).__name__}", flush=True)
+                  # Before retrying, the next loop checks whether the dispatch actually created a run.
+                  time.sleep(15 * (attempt + 1))
+              raise RuntimeError("Could not dispatch the next refresh; the backup schedule will restart the chain.")
+
+          if __name__ == "__main__":
+              if os.environ["CHAIN_MODE"] == "backup":
+                  backup()
+              else:
+                  chain()
+
+      - name: Restart refresh chain
+        if: steps.check.outputs.start == 'true'
+        run: echo "Restarting the refresh chain."
+      - name: Skip backup refresh
+        if: steps.check.outputs.start == 'false'
+        run: echo "An active refresh chain already exists."
+
+  refresh:
+    needs: backup
+    if: ${{ !cancelled() && (github.event_name != 'schedule' || needs.backup.outputs.start == 'true') }}
+    runs-on: ubuntu-latest
+    concurrency:
+      group: refresh
+      cancel-in-progress: false
+    permissions:
+      contents: write
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
@@ -45,3 +238,183 @@ jobs:
             sleep 10
           done
           exit 1
+
+  # Wait until one hour after this refresh started, then start the next run.
+  # This job does not hold the refresh concurrency group.
+  chain:
+    needs: refresh
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && needs.refresh.result != 'skipped' && needs.refresh.result != 'cancelled' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    permissions:
+      actions: write
+    steps:
+      - name: Start the next hourly refresh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHAIN_MODE: chain
+        shell: python
+        run: |
+          import os, sys, json, time, urllib.request, urllib.error
+          from datetime import datetime, timezone, timedelta
+
+          BASE = os.environ.get("GITHUB_API_URL", "https://api.github.com") + "/repos/" + os.environ["GITHUB_REPOSITORY"]
+          RUN_ID = int(os.environ["GITHUB_RUN_ID"])
+          WORKFLOW = "/actions/workflows/refresh.yml"
+
+          def notice(msg):
+              print("::notice::" + msg, flush=True)
+
+          def request(method, path, body=None):
+              req = urllib.request.Request(
+                  BASE + path, method=method,
+                  data=json.dumps(body).encode() if body is not None else None,
+                  headers={
+                      "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                      "Accept": "application/vnd.github+json",
+                      "X-GitHub-Api-Version": "2022-11-28",
+                      "User-Agent": "jobhub-refresh-chain",
+                  })
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  data = r.read()
+                  return json.loads(data) if data else None
+
+          def get(path):
+              for attempt in range(5):
+                  try:
+                      return request("GET", path)
+                  except urllib.error.HTTPError as e:
+                      if e.code not in (408, 429, 500, 502, 503, 504) or attempt == 4:
+                          raise
+                  except (urllib.error.URLError, TimeoutError, OSError):
+                      if attempt == 4:
+                          raise
+                  time.sleep(5 * (attempt + 1))
+
+          def recent_runs():
+              result = []
+              for page in range(1, 6):
+                  batch = get(WORKFLOW + f"/runs?branch=main&per_page=100&page={page}")["workflow_runs"]
+                  result.extend(batch)
+                  if len(batch) < 100:
+                      break
+                  # Only recent history is needed; active jobs cannot last for days.
+                  oldest = min(parse(r["created_at"]) for r in batch)
+                  if time.time() - oldest > 24 * 3600 and any(r["id"] == RUN_ID for r in result):
+                      break
+              return result
+
+          def parse(s):
+              return datetime.fromisoformat(s.replace("Z", "+00:00")).timestamp()
+
+          def bahrain(ts):
+              return datetime.fromtimestamp(ts, timezone(timedelta(hours=3))).strftime("%Y-%m-%d %H:%M:%S Bahrain time")
+
+          def jobs_of(run):
+              data = get(f"/actions/runs/{run['id']}/jobs?filter=latest&per_page=100")["jobs"]
+              return {j["name"]: j for j in data}
+
+          def step_done(job, name):
+              return bool(job and any(s.get("name") == name and s.get("conclusion") == "success" for s in (job.get("steps") or [])))
+
+          def active_participant(run, undecided_schedule):
+              # Refresh the snapshot because the run may have changed since listing.
+              run = get(f"/actions/runs/{run['id']}")
+              if run["status"] == "completed":
+                  return False
+              jobs = jobs_of(run)
+              refresh = jobs.get("refresh")
+              chain = jobs.get("chain")
+              if run["event"] == "schedule":
+                  backup = jobs.get("backup")
+                  if step_done(backup, "Skip backup refresh"):
+                      return False
+                  if not step_done(backup, "Restart refresh chain"):
+                      if backup and backup.get("status") == "completed":
+                          return False
+                      return undecided_schedule
+              if refresh and refresh.get("conclusion") in ("cancelled", "skipped"):
+                  return bool(chain and chain.get("status") != "completed")
+              return True
+
+          def current():
+              return get(f"/actions/runs/{RUN_ID}")
+
+          def backup():
+              me = current()
+              existing = None
+              for other in sorted(recent_runs(), key=lambda r: r["run_number"], reverse=True):
+                  if other["id"] == RUN_ID or other["status"] == "completed":
+                      continue
+                  older = other["run_number"] < me["run_number"]
+                  # If two backup schedules overlap, the older one takes precedence.
+                  if not older and other["event"] == "schedule":
+                      continue
+                  if active_participant(other, undecided_schedule=older):
+                      existing = other
+                      break
+              start = existing is None
+              with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                  f.write("start=" + ("true" if start else "false") + "\n")
+              if start:
+                  notice("No active refresh chain found; the backup schedule will restart it.")
+              else:
+                  notice(f"Skipping backup schedule; run {existing['id']} is still active.")
+
+          def successor(me):
+              for other in sorted(recent_runs(), key=lambda r: r["run_number"], reverse=True):
+                  if other["run_number"] <= me["run_number"]:
+                      continue
+                  other = get(f"/actions/runs/{other['id']}")
+                  if other["status"] == "completed":
+                      chain = jobs_of(other).get("chain")
+                      # A newer run that completed its own handoff owns the continuation.
+                      if chain and chain.get("conclusion") == "success":
+                          return other
+                      continue
+                  if active_participant(other, undecided_schedule=False):
+                      return other
+              return None
+
+          def chain():
+              began = time.time()
+              me = current()
+              refresh = jobs_of(me).get("refresh") or {}
+              started_text = refresh.get("started_at") or me.get("run_started_at") or me["created_at"]
+              started = parse(started_text)
+              target = started + 3600
+              wake = min(max(target, began + 60), began + 3660)
+              notice(f"Refresh started at {bahrain(started)}; next refresh due at {bahrain(wake)}.")
+
+              # Keep waiting until the deadline so this run remains a fallback if that newer run is cancelled.
+              while True:
+                  remaining = wake - time.time()
+                  if remaining <= 0:
+                      break
+                  time.sleep(min(remaining, 300))
+
+              for attempt in range(4):
+                  other = successor(me)
+                  if other:
+                      notice(f"Not dispatching; newer run {other['id']} ({other['event']}) continues the chain.")
+                      return
+                  try:
+                      response = request("POST", WORKFLOW + "/dispatches", {"ref": "main"})
+                      notice(f"Dispatched the next hourly refresh at {bahrain(time.time())}.")
+                      return
+                  except urllib.error.HTTPError as e:
+                      detail = e.read().decode(errors="replace")[:300]
+                      print(f"Dispatch attempt {attempt + 1} failed: HTTP {e.code}: {detail}", flush=True)
+                      if e.code in (401, 403, 404, 422):
+                          raise
+                  except (urllib.error.URLError, TimeoutError, OSError) as e:
+                      print(f"Dispatch attempt {attempt + 1} failed: {type(e).__name__}", flush=True)
+                  # Before retrying, the next loop checks whether the dispatch actually created a run.
+                  time.sleep(15 * (attempt + 1))
+              raise RuntimeError("Could not dispatch the next refresh; the backup schedule will restart the chain.")
+
+          if __name__ == "__main__":
+              if os.environ["CHAIN_MODE"] == "backup":
+                  backup()
+              else:
+                  chain()
